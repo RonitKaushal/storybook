@@ -7,10 +7,11 @@
 
   const P = [
     // Ch 3: Chudail Gaon (43–60)
-    { page: 43, chapter: 'ch3', chapterStart: true, heading: 'Laal Batti Ki Gali', blocks: [
-      { p: 'Chudail Gaon dekhne mein kisi purane Rajasthani mele jaisa lag raha tha — bas yahan muskaan bahut lambi thi aur diye ka rang icy blue.' },
-      { p: 'Chudailon ka sabse bada niyam hota hai mehmaan-nawazi. Agar koi unke gaon mein shanti se aaye, toh wo pehle izzat deti hain — par agar kisi ne rule toda, toh seedha qaid!' },
-      { who: 'Roman', tone: 'dheere se', d: 'Aankhein neeche rakho, gardan seedhi, aur kisi se zyada friendship mat karo.' }
+    { page: 43, chapter: "ch3", chapterStart: true, heading: "Laal Batti Ki Gali",
+      blocks: [
+      {"p":"Chudail Gaon dekhne mein kisi purane Rajasthani mele jaisa lag raha tha — bas yahan muskaan bahut lambi thi aur diye ka rang icy blue."},
+      {"p":"Chudailon ka sabse bada niyam hota hai mehmaan ki izzat. Agar koi unke gaon mein shanti se aaye, toh wo pehle izzat deti hain — par agar kisi ne rule toda, toh seedha lock-up!"},
+      {"who":"Roman","tone":"dheere se","d":"Normal walk. Kisi ko ghoorna nahi. Harry, tu bas shopping review mat shuru kar dena."}
     ]},
     { page: 44, chapter: 'ch3', heading: 'Harry Ka Ulta Swag', blocks: [
       { p: 'Harry poore style mein ulte laal sneakers pehen ke chest phulaa ke chal raha tha — Rashmika ko dekh ke aankh maar raha tha.' },
@@ -18,37 +19,43 @@
       { p: 'Tabhi uski ulte joote ki aedi ek patthar mein phansi aur Harry hawa mein ghoom ke seedha ek badi si gende ke phoolon wali gaadi par gira!' },
       { sfx: 'DHADAAM!! PHATAAK!!' }
     ]},
-    { page: 45, chapter: 'ch3', heading: 'Chudail Auntie Ka Gussa', blocks: [
-      { p: 'Peela aur narangi genda har jagah udd raha tha. Gaadi ke peeche khadi ek lambi Chudail Auntie ke kaan se dhua nikal gaya.' },
-      { who: 'Chudail Auntie', d: 'MERE SHAADI KE PHOOL!! Ye kaun bewakoof nakli ulte joote pehen ke ludhak raha hai?!' },
-      { p: 'Harry kursi ki tarah kaamp gaya. Roman dheere se peeche khisak gaya. Par Rashmika aage badhi aur pyaar se saare phool sametne lagi.' },
-      { who: 'Rashmika', d: 'Maaf kar do Auntie! Mera bhai naya-naya mara hai — abhi theek se chalna bhi nahi aata!' }
+    { page: 45, chapter: "ch3", heading: "Chudail Auntie Ka Gussa",
+      blocks: [
+      {"p":"Peela aur narangi genda har jagah udd raha tha. Gaadi ke peeche khadi ek lambi Chudail Auntie ke kaan se dhua nikal gaya."},
+      {"who":"Chudail Auntie","d":"MERE SHAADI KE PHOOL!! Ye kaun bewakoof nakli ulte joote pehen ke ludhak raha hai?!"},
+      {"p":"Harry kaamp gaya. Roman turant usse uthakar phool sametne laga. Rashmika bhi help karne aa gayi."},
+      {"who":"Rashmika","d":"Maaf kar do Auntie! Mera bhai naya-naya mara hai — abhi theek se chalna bhi nahi aata!"}
     ]},
-    { page: 46, chapter: 'ch3', heading: 'Aam Ke Saboon Ki Khushboo', blocks: [
-      { p: 'Auntie ne ghoom kar Harry ke paas aakar lambi saans li. Sabki jaan gale mein aa gayi.' },
-      { who: 'Chudail Auntie', d: 'Naya mara hai? Toh isme se… aam wale saboon aur paseene ki khushboo kyun aa rahi hai?' },
-      { p: 'Roman turant beech mein aake nakli rone laga!' },
-      { who: 'Roman', d: 'Haaye Auntie, mat puchho! Surat mein pakke aam pe phisal ke bechara guzar gaya! Tab se aam ki khushboo aati hai!' },
-      { p: 'Auntie bechari emotional ho gayi aur bol kar aage badh gayi — “Hayye, bechara jawaan bacha!”' }
+    { page: 46, chapter: "ch3", heading: "Aam Ke Saboon Ki Khushboo",
+      blocks: [
+      {"p":"Auntie ne ghoom kar Harry ke paas aakar lambi saans li. Sabki jaan gale mein aa gayi."},
+      {"who":"Chudail Auntie","d":"Naya mara hai? Toh isme se… aam wale saboon aur paseene ki khushboo kyun aa rahi hai?"},
+      {"p":"Roman turant beech mein aake nakli rone laga!"},
+      {"who":"Roman","d":"Auntie, iska aam se emotional connection hai. Aakhri kaam mango shake order karna tha. Delivery aayi, customer chala gaya."},
+      {"p":"Auntie bechari emotional ho gayi aur bol kar aage badh gayi — “Hayye, bechara jawaan bacha!”"}
     ]},
-    { page: 47, chapter: 'ch3', heading: 'Meetha Paan Trap', blocks: [
-      { p: 'Aage chowk par chandi ki thali mein chamakte laal paan liye do khoobsurat Chudailen khadi thi.' },
-      { who: 'Host', d: 'Aaiye musafir! Ek meetha paan khaa lijiye — swaad aisa ki hamesha yahin rukne ka mann karega!' },
-      { p: 'Harry ki laar tapak gayi. “Arre wah, free paan!” Roman ne uska collar kheench liya. Nancy muskura kar haath jod kar boli.' },
-      { who: 'Nancy', d: 'Shukriya Didi! Par humara subah suraj uge tak vrat hai — aur hamare yahan vrat todna sabse bada paap hota hai!' }
+    { page: 47, chapter: "ch3", heading: "Meetha Paan Trap",
+      blocks: [
+      {"p":"Aage chowk par chandi ki thali mein chamakte laal paan liye do khoobsurat Chudailen khadi thi."},
+      {"who":"Host","d":"Aaiye musafir! Ek meetha paan khaa lijiye — swaad aisa ki hamesha yahin rukne ka mann karega!"},
+      {"p":"Harry ki laar tapak gayi. “Arre wah, free paan!” Roman ne uska collar kheench liya. Nancy muskura kar haath jod kar boli."},
+      {"who":"Nancy","d":"Didi, humne sunrise tak kuch na khaane ka vaada kiya hai. Aapke gate par likha hai na — mehmaan ka vrat zabardasti nahi tudwa sakte?"}
     ]},
-    { page: 48, chapter: 'ch3', heading: 'Vrat Ki Taaqat', blocks: [
-      { p: 'Dono Chudailen turant peeche hat gayi aur aadar se sir jhuka diya.' },
-      { who: 'Host', d: 'Arre, subah tak vrat! Toh hum majboor nahi kar sakte. Khushi se guzariye.' },
-      { p: 'Aage badh kar Roman ne Nancy ko hairaani se dekha.' },
-      { who: 'Roman', d: 'Tujhe bhooton ka kuch nahi pata, phir bhi Chudail ko outsmart kar diya!' },
-      { who: 'Nancy', d: 'Simple logic hai. Unhe sirf inkaar karna bura lagta tha. Ek bade niyam (vrat) ne unka niyam cancel kar diya.' }
+    { page: 48, chapter: "ch3", heading: "Board Ki Chhoti Line",
+      blocks: [
+      {"p":"Dono Chudailen turant peeche hat gayi aur aadar se sir jhuka diya."},
+      {"who":"Host","d":"Arre, subah tak vrat! Toh hum majboor nahi kar sakte. Khushi se guzariye."},
+      {"p":"Aage badh kar Roman ne Nancy ko hairaani se dekha."},
+      {"who":"Roman","d":"Nice! Maine paan ka trap yaad kiya, tune board ki chhoti line padh li. Team mein tu isi liye hai."},
+      {"who":"Nancy","d":"Unke gaon ka rule unhi par use kiya. Bas."}
     ]},
-    { page: 49, chapter: 'ch3', heading: 'Chauraha Aur Kali Billi', blocks: [
-      { p: 'Agla mod ek bade kaale chauraha pe khula. Wahan jale hue diyon ke beech ek moti si kaali billi baithi thi, jo seedha Kabir ko ghoor rahi thi.' },
-      { p: 'Harry', d: 'Bhai! Billi ne raasta kaat diya! Chalo 2 minute ruk ke aage badhte hain!' },
-      { who: 'Kabir', d: 'Billi ko shayad chai peene jaana hai. Sidhe chalo.' },
-      { p: 'Billi ne Kabir ke paas se guzarte hue ajeeb si ghuraati awaaz nikali — uski peeth ke baal poore khade ho gaye.' }
+    { page: 49, chapter: "ch3", heading: "Chauraha Aur Kali Billi",
+      blocks: [
+      {"p":"Agla mod ek bade kaale chauraha pe khula. Wahan jale hue diyon ke beech ek moti si kaali billi baithi thi, jo seedha Kabir ko ghoor rahi thi."},
+      {"who":"Harry","d":"Billi ne raasta kaat diya. Ab?"},
+      {"who":"Kabir","d":"Billi ko shayad chai peene jaana hai. Sidhe chalo."},
+      {"p":"Billi ne Kabir ke paas se guzarte hue ajeeb si ghuraati awaaz nikali — uski peeth ke baal poore khade ho gaye."},
+      {"who":"Roman","d":"Ab usko jaane de. Kaali billi bad luck nahi hai. Par yeh Kabir ko hi kyun ghoor rahi hai?"}
     ]},
     { page: 50, chapter: 'ch3', heading: 'Peeche Se Awaaz', blocks: [
       { p: 'Chauraha paar karte hi gali ekdam sooni ho gayi. Saare neele diye ek-ek karke bujhne lage.' },
@@ -63,11 +70,12 @@
       { who: 'Awaaz', d: 'Harry… ek baar toh dekh… itne pyar se bula rahi hoon…' },
       { p: 'Kabir ne bina mudke apna kaala phone screen sheeshe ki tarah aage karke peeche dekha. “Uske pair batti ki line par ruk gaye hain. Ab aur aage nahi aa sakti.”' }
     ]},
-    { page: 52, chapter: 'ch3', heading: 'Sheeshe Wala Pul', blocks: [
-      { p: 'Gali ek chamakti kaali nadi ke kinare khatam hui. Saamne bilkul ek jaise do lakdi ke pul the.' },
-      { p: 'Roman ne bataya ki ek pul Pishach Border jaata hai, aur doosra seedha Bridal Well mein ghasit ke le jaata hai.' },
-      { who: 'Roman', d: 'Dono pe mitti saaf hai! Kaunsa asli hai kaise pata chalega?' },
-      { p: 'Nancy paani ke bilkul kinare baith gayi. “Paani kabhi jhooth nahi bolta. Dhyan se dono laalten ki parchhayi dekho.”' }
+    { page: 52, chapter: "ch3", heading: "Sheeshe Wala Pul",
+      blocks: [
+      {"p":"Gali ek chamakti kaali nadi ke kinare khatam hui. Saamne bilkul ek jaise do lakdi ke pul the."},
+      {"p":"Roman ne bataya ki ek pul Pishach Border jaata hai, aur doosra seedha Bridal Well mein ghasit ke le jaata hai."},
+      {"who":"Roman","d":"Yahan fake pul ki reflection match nahi karti. Nancy, paani check kar. Main peeche nazar rakhta hoon."},
+      {"p":"Nancy paani ke paas jhuki. “Haan, dono lantern ek jaisi nahi hil rahi.”"}
     ]},
     { page: 53, chapter: 'ch3', heading: 'Reflection Ka Sach', blocks: [
       { p: 'Right wale pul par laal batti hawa se left taraf jhool rahi thi — par paani mein uski reflection right taraf jaa rahi thi!' },
@@ -88,11 +96,12 @@
       { p: 'Rashmika ne apne baalon se apna spare pink ribbon khola aur laal choodiyon ke paas pyaar se rakh diya.' },
       { p: 'Meera-bai ka thanda neela diya achanak chamak kar halke safed-peele rang ka ho gaya.' }
     ]},
-    { page: 56, chapter: 'ch3', heading: 'Ek Khatarnaak Khabar', blocks: [
-      { p: 'Meera-bai ne ghabra kar peeche chhaton ki taraf dekha.' },
-      { who: 'Meera-bai', d: 'Suno! Gaon ke buzurg isliye pareshan hain kyunki aaj raat sirf 5 insaan nahi — ek purana ‘Pret-Swaroop’ (shape-shifting body-thief) bhi tumhare raaste mein ghus chuka hai!' },
-      { who: 'Roman', d: 'Pret-Swaroop?! Wo kaisa dikhta hai?' },
-      { who: 'Meera-bai', tone: 'dheere se', d: 'Bilkul us insaan jaisa… jis par tum sabse zyada bharosa karte ho.' }
+    { page: 56, chapter: "ch3", heading: "Ek Khatarnaak Khabar",
+      blocks: [
+      {"p":"Meera-bai ne ghabra kar peeche chhaton ki taraf dekha."},
+      {"who":"Meera-bai","d":"Suno! Gaon ke buzurg isliye pareshan hain kyunki aaj raat sirf 5 insaan nahi — ek purana ‘Pret-Swaroop’ (shape-shifting body-thief) bhi tumhare raaste mein ghus chuka hai!"},
+      {"who":"Roman","d":"Chehra copy karne wala? Haan, diary mein tha. Par usko pehchaanein kaise — shadow se ya kisi aur sign se?"},
+      {"who":"Meera-bai","d":"Face pe bharosa mat karna. Uski shadow aur body heat check karna. Woh uska chehra pehnega jis par tum sabse zyada trust karte ho."}
     ]},
     { page: 57, chapter: 'ch3', heading: 'Alert Baj Gaya!', blocks: [
       { p: 'Chhaton par laal dhue wale patakhe phat pade! Shikariyon ne aakhir Harry ke paseene ki garmi soongh hi li thi!' },
@@ -108,25 +117,28 @@
       { p: 'Usne apni kaanpti hui ungliyan gini — ek, do, teen, chaar.' },
       { who: 'Meera-bai', d: 'Mujhe toh sirf CHAAR logo ki body heat mehsoos hui.' }
     ]},
-    { page: 59, chapter: 'ch3', heading: 'Joote Seedhe, Par Darr Bada', blocks: [
-      { p: 'Boundary ke paar aate hi Harry zameen pe baith gaya aur apne laal joote seedhe pehen ke rone jaisa khush hua.' },
-      { who: 'Harry', d: 'Aaha! Meri ungliyan aazaad ho gayi! Swarg hai!' },
-      { p: 'Nancy ne Vetaal ka brass compass nikala. Sui seedhi ek kaale maidan ki taraf ishara kar rahi thi jahan hari aag jal rahi thi.' },
-      { who: 'Roman', d: 'Ab bilkul chup rehna padega… Realm II aa gaya.' }
+    { page: 59, chapter: "ch3", heading: "Joote Seedhe, Par Darr Bada",
+      blocks: [
+      {"p":"Boundary ke paar aate hi Harry zameen pe baith gaya aur apne laal joote seedhe pehen ke rone jaisa khush hua."},
+      {"who":"Harry","d":"Aaha! Meri ungliyan aazaad ho gayi! Swarg hai!"},
+      {"p":"Nancy ne Vetaal ka peetal ka compass nikala. Sui seedhi ek kaale maidan ki taraf ishara kar rahi thi jahan hari aag jal rahi thi."},
+      {"who":"Roman","d":"Pishach ka area. Ab silent mode — asli wala, vibration bhi nahi."}
     ]},
-    { page: 60, chapter: 'ch3', heading: 'Ch 3 End — Pishach Border', blocks: [
-      { p: 'Saamne kaali raakh ka samandar tha. Sukhe bans ke khambhon pe chhoti-chhoti safed ghantiyan baj rahi thi.' },
-      { sfx: 'CLACK... CLACK...' },
-      { p: 'Pishach dekh nahi paate… wo sirf GARMI aur AWAAZ sun kar shikar karte hain.' },
-      { sfx: 'END OF CHAPTER 3' }
+    { page: 60, chapter: "ch3", heading: "Ch 3 End — Pishach Border",
+      blocks: [
+      {"p":"Saamne kaali raakh ka samandar tha. Sukhe bans ke khambhon pe chhoti-chhoti safed ghantiyan baj rahi thi."},
+      {"sfx":"CLACK... CLACK..."},
+      {"p":"Is ilake ke Pishach dekh nahi paate. Woh body heat aur awaaz se shikar dhoondhte hain."},
+      {"sfx":"END OF CHAPTER 3"}
     ]},
 
     // Ch 4: Pishach Shamshan (61–78)
-    { page: 61, chapter: 'ch4', chapterStart: true, heading: 'Raakh Ki Duniya', blocks: [
-      { p: 'Pishach Shamshan mein na hawa thi, na chaand — bas thandi raakh aur hari chitaon ki roshni.' },
-      { p: 'Roman ne zameen par chamakte neele sendha namak ki ek patli line kheench di.' },
-      { who: 'Roman', tone: 'dheere se', d: 'Koi khansi nahi, koi chheenk nahi. Ek awaaz bhi gayi toh sab pakde jayenge.' },
-      { p: 'Jaise hi usne ‘chheenk’ bola, Harry ki naak mein duniya bhar ki khujli shuru ho gayi!' }
+    { page: 61, chapter: "ch4", chapterStart: true, heading: "Raakh Ki Duniya",
+      blocks: [
+      {"p":"Pishach Shamshan mein na hawa thi, na chaand — bas thandi raakh aur hari chitaon ki roshni."},
+      {"p":"Roman ne zameen par chamakte neele sendha namak ki ek patli line kheench di."},
+      {"who":"Roman","tone":"dheere se","d":"Dheere chalna. Yeh line thoda time degi, invisibility nahi. Harry, please abhi chheenk ka plan mat banana."},
+      {"p":"Jaise hi usne ‘chheenk’ bola, Harry ki naak mein duniya bhar ki khujli shuru ho gayi!"}
     ]},
     { page: 62, chapter: 'ch4', heading: 'Uda Hua Lantern', blocks: [
       { p: 'Kabir ne ek purana jang laga lantern utha kar hansi mein dikhaya.' },
@@ -153,16 +165,18 @@
       { who: 'Rashmika', tone: 'dheere se', d: 'Chup rehna Harry. Main khush hoon ki tum mere peeche andar aaye.' },
       { p: 'Harry ne mann mein socha: “Agar aaj mar bhi jaun, toh kam se kam Rashmika ka haath pakad ke hero ban kar marunga!”' }
     ]},
-    { page: 66, chapter: 'ch4', heading: 'Makkhan Aur Darr Ki Khushboo', blocks: [
-      { p: 'Pishach seedha dhol ke chhed par jhuk gaya. Uski hari aankhein andhere mein chamak rahi thi.' },
-      { who: 'Pishach', d: 'Garam… khoon… darr… koi andar paseena baha raha hai!' },
-      { p: 'Bagal wale dhol mein Nancy ne kuch thande koyle aur Rashmika ka geela rumaal dekha. Uske dimaag ki batti jal gayi.' }
+    { page: 66, chapter: "ch4", heading: "Makkhan Aur Darr Ki Khushboo",
+      blocks: [
+      {"p":"Pishach seedha dhol ke chhed par jhuk gaya. Uski hari aankhein andhere mein chamak rahi thi."},
+      {"who":"Pishach","d":"Garam… khoon… darr… koi andar paseena baha raha hai!"},
+      {"p":"Nancy ne dhol ke chhed se dekha. Bahar ek chhota neela koyla ab bhi chamak raha tha. Usne rumaal se use uthaya aur Roman ko ishara kiya."}
     ]},
-    { page: 67, chapter: 'ch4', heading: 'Thermal Decoy!', blocks: [
-      { p: 'Nancy ne garam koyle ko geele rumaal mein lapet diya — usse insaan ke sharir jaisi 37 degree bhaap nikalne lagi.' },
-      { p: 'Roman ne cricket bowler ki tarah run-up leke rumaal seedha door raakh ke gaddhe mein phenka!' },
-      { sfx: 'WHOOOSH! HISSS!' },
-      { p: 'Saare Pishach cheekh ke us bhaap wale rumaal par jhapat pade! Paanchon dost chupke se nikal gaye.' }
+    { page: 67, chapter: "ch4", heading: "Garmi Wala Dhokha",
+      blocks: [
+      {"p":"Pretlok ka neela koyla rumaal mein lapette hi garam dhundh chhodne laga. Pishach ka chehra turant us taraf muda. Nancy ka guess sahi tha — use heat chahiye thi, chehra nahi."},
+      {"p":"Roman ne dhol ke chhed se rumaal door raakh ke gaddhe mein phenka."},
+      {"sfx":"WHOOOSH! HISSS!"},
+      {"p":"Saare Pishach cheekh ke us bhaap wale rumaal par jhapat pade! Paanchon dost chupke se nikal gaye."}
     ]},
     { page: 68, chapter: 'ch4', heading: 'Harry Ka Lota Kaand', blocks: [
       { p: '100 kadam tak sab ekdam film jaisa smooth chal raha tha… jab tak Harry ne apna pair ek khaali peetal ke lote par nahi maar diya.' },
@@ -175,11 +189,12 @@
       { p: 'Saamne ek patli patthar ki tunnel dikhi — bas us tak pahunchna tha.' },
       { p: 'Roman ne peeche mud kar apna neela sendha namak aur rai dono hava mein phenk di!' }
     ]},
-    { page: 70, chapter: 'ch4', heading: 'Namak Ka Dhamaka', blocks: [
-      { p: 'Jaise hi Pishach us safed line pe aaya — ek neeli bijli chamki aur use 10 foot peeche phenk diya!' },
-      { sfx: 'KZZZAAAK!!' },
-      { who: 'Nancy', d: 'Roman, ye namak sach mein kaam karta hai?!' },
-      { who: 'Roman', d: 'Dadi ke nuskhe pe kabhi shak mat karna behan!' }
+    { page: 70, chapter: "ch4", heading: "Namak Ka Dhamaka",
+      blocks: [
+      {"p":"Jaise hi Pishach us safed line pe aaya — ek neeli bijli chamki aur use 10 foot peeche phenk diya!"},
+      {"sfx":"KZZZAAAK!!"},
+      {"who":"Nancy","d":"Roman, ye namak sach mein kaam karta hai?!"},
+      {"who":"Roman","d":"Yahan ka neela namak hai, behan. Pretlok ka security guard samajh. Ghar ka table salt mat utha laana next time."}
     ]},
     { page: 71, chapter: 'ch4', heading: 'Pishach Elder Ka Sawaal', blocks: [
       { p: 'Tunnel ke doosre taraf ek bada, safed baalon wala Pishach buzurg rasta rok kar khada tha.' },
@@ -192,16 +207,18 @@
       { who: 'Elder', d: 'Ajeeb baat hai… tum mein se ek pehle hi raakh jaisa thanda bolta hai. Jaao.' },
       { p: 'Roman ne chaunk kar Kabir ko dekha — Kabir sirf muskura ke aage chal pada.' }
     ]},
-    { page: 73, chapter: 'ch4', heading: 'Parle-G Break', blocks: [
-      { p: 'Border ki seedhiyon pe ruk kar sabne saans li. Harry ne apni jeb se ek pichka hua Parle-G ka packet nikala.' },
-      { who: 'Harry', d: 'Good news: biscuit zinda hain! Bad news: powder ban chuke hain!' },
-      { p: 'Sab has-has ke lotpot ho gaye. Roman bola — “Agar bhoot Parle-G khaa le toh use chai milegi kya?”' },
-      { p: 'Ek pal ke liye sab bhool gaye ki wo maut ke beech khade hain.' }
+    { page: 73, chapter: "ch4", heading: "Parle-G Break",
+      blocks: [
+      {"p":"Border ki seedhiyon pe ruk kar sabne saans li. Harry ne apni jeb se ek pichka hua Parle-G ka packet nikala."},
+      {"who":"Harry","d":"Good news: biscuit zinda hain! Bad news: powder ban chuke hain!"},
+      {"p":"Roman ne packet dekha. “Biscuit nahi bache, instant breakfast ban gaya. Bas chamach missing hai.” Harry ne bag se chamach nikala. Is baar sab hans pade."},
+      {"p":"Ek pal ke liye sab bhool gaye ki wo maut ke beech khade hain."}
     ]},
-    { page: 74, chapter: 'ch4', heading: 'Imli Aur Bargad Ka Gate', blocks: [
-      { p: 'Seedhiyan upar jaate hi raakh gayab ho gayi. Saamne bade-bade imli aur bargad ke ped the — jugnuon se chamakte hue.' },
-      { who: 'Roman', d: 'Dhyan se suno — Realm III aa gaya. Yakshini Jungle.' },
-      { who: 'Roman', d: 'Ye log panje se nahi maarti. Ye tumhe wo dikhati hain jo tum sabse zyada CHAHTE ho. Zyada der dekha toh yahin reh jaoge.' }
+    { page: 74, chapter: "ch4", heading: "Imli Aur Bargad Ka Gate",
+      blocks: [
+      {"p":"Seedhiyan upar jaate hi raakh gayab ho gayi. Saamne bade-bade imli aur bargad ke ped the — jugnuon se chamakte hue."},
+      {"who":"Roman","d":"Yakshini Jungle. Yahan tumhari favourite cheez hi trap banti hai. Harry, Rashmika saamne se aaye toh pehle check kar lena ki asli wali bagal mein toh nahi hai."},
+      {"who":"Roman","d":"Dhokha jitna perfect lage, utna doubt karo. Real life mein chai ke saath kam se kam ek biscuit toh toota milta hai."}
     ]},
     { page: 75, chapter: 'ch4', heading: 'Bina Echo Wali Ghungroo', blocks: [
       { p: 'Kuch door jaate hi chandi ke ghungroo ki meethi awaaz sunai di — bilkul bachpan ki yaadon jaisi.' },

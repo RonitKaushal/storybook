@@ -12,11 +12,12 @@
       { who: 'Fake Dadi', d: 'Aaja beta, kuch nahi hua tha. Sab sapna tha. Chai pee le.' },
       { p: 'Roman muskuraya aur cup pakadne hi wala tha — par ek inch door ruk gaya.' }
     ]},
-    { page: 80, chapter: 'ch5', heading: 'Mendhak Test!', blocks: [
-      { who: 'Roman', d: 'Dadi, ek chhota sa sawal — third class mein maine kaunsa kaand kiya tha?' },
-      { p: 'Fake Dadi hans ke boli: “Tu bahut sharif bacha tha beta, kabhi shararat nahi ki!”' },
-      { p: 'Roman zor se has pada! “PAKDA GAYA! Asli Dadi toh roz yaad dilaati hain ki maine unke steel dabbe mein mendhak daal diya tha!”' },
-      { p: 'Ek pal mein Fake Dadi hazaron gulaabi pankhudiyon mein bikhar gayi!' }
+    { page: 80, chapter: "ch5", heading: "Mendhak Test!",
+      blocks: [
+      {"who":"Roman","d":"Dadi, school mein meri sabse famous complaint kaunsi thi? Woh tiffin wala scene?"},
+      {"p":"Fake Dadi hans ke boli: “Tu bahut sharif bacha tha beta, kabhi shararat nahi ki!”"},
+      {"p":"Roman ne cup neeche rakh diya. “Main aur sharif? Casting achhi hai, research weak. Asli Dadi aaj bhi steel ke dabbe wala mendhak nahi bhooli.”"},
+      {"p":"Ek pal mein Fake Dadi hazaron gulaabi pankhudiyon mein bikhar gayi!"}
     ]},
     { page: 81, chapter: 'ch5', heading: 'Superstar Harry Ki Entry', blocks: [
       { p: 'Doosri taraf kamal ke talaab par ek chamakdaar stage bana hua tha — aur wahan khada tha ek ultra-handsome, cool chashme wala ‘Superstar Harry’!' },
@@ -36,21 +37,24 @@
       { p: 'Fake Harry gusse mein hari dhua banke phat gaya: “Kaun bewakoof girne wale ko chunta hai?!”' },
       { p: 'Asli Harry hawa mein ud raha tha — “Ab se main roz jaan-bujh ke giroonga!”' }
     ]},
-    { page: 84, chapter: 'ch5', heading: 'Echo Test', blocks: [
-      { p: 'Tabhi aawaz aayi — taak! taak! Nancy zor-zor se taali baja kar rasta dhoondh rahi thi.' },
-      { who: 'Nancy', d: 'Asli ped sound wapas bhejte hain. Yakshini ki dhundh sound pee jaati hai! Jis taraf echo aaye, wahi asli raasta hai!' },
-      { p: 'Roman, Rashmika aur Harry turant Nancy ki taraf daude — sab gale mile. Tabhi peeche se bilkul shaant Kabir chalta hua aaya.' }
+    { page: 84, chapter: "ch5", heading: "Echo Test",
+      blocks: [
+      {"p":"Tabhi aawaz aayi — taak! taak! Nancy zor-zor se taali baja kar rasta dhoondh rahi thi."},
+      {"who":"Nancy","d":"Is taraf meri taali wapas sunai di. Udhar sirf chup. Roman ke rule se match karta hai — dhundh wala raasta fake hai. Idhar aao!"},
+      {"p":"Roman, Rashmika aur Harry turant Nancy ki taraf daude — sab gale mile. Tabhi peeche se bilkul shaant Kabir chalta hua aaya."}
     ]},
-    { page: 85, chapter: 'ch5', heading: 'Kabir Ko Kisi Ne Nahi Roka?', blocks: [
-      { who: 'Rashmika', d: 'Tumhe jungle ne koi sapna nahi dikhaya? Ya tumhari Nani ka ghar?' },
-      { who: 'Kabir', d: 'Dhokha unhe milta hai jinke dil mein lalach ho. Mera dil shaant hai.' },
-      { p: 'Nancy ne chup-chaap note kiya — poore jungle mein sirf Kabir ek tha jiske kapdon pe ek bhi jugnu ya phool nahi chipka tha.' }
+    { page: 85, chapter: "ch5", heading: "Kabir Ko Kisi Ne Nahi Roka?",
+      blocks: [
+      {"who":"Rashmika","d":"Tumhe jungle ne koi sapna nahi dikhaya? Ya tumhari Nani ka ghar?"},
+      {"who":"Kabir","d":"Mujhe kya pata. Shayad meri wish list boring hai."},
+      {"p":"Nancy ne chup-chaap note kiya — poore jungle mein sirf Kabir ek tha jiske kapdon pe ek bhi jugnu ya phool nahi chipka tha."}
     ]},
-    { page: 86, chapter: 'ch5', heading: 'FALSE EXIT TWIST!', blocks: [
-      { p: 'Aage chalte hue achanak ek bada safed darwaza dikha — upar board laga tha: “NAVAPUR — 1 KM!”' },
-      { p: 'Harry khushi se kood pada! “Hum bach gaye!! Ghar aa gaya!!” Sab darwaze ke paas daude.' },
-      { p: 'Par Nancy achanak ruk gayi — uska brass compass seedha ULTA ghoom raha tha!' },
-      { who: 'Nancy', d: 'RUKO!! Board ki spelling dekho — saare akshar ULTE likhe hain!!' }
+    { page: 86, chapter: "ch5", heading: "FALSE EXIT TWIST!",
+      blocks: [
+      {"p":"Aage chalte hue achanak ek bada safed darwaza dikha — upar board laga tha: “NAVAPUR — 1 KM!”"},
+      {"p":"Harry khushi se kood pada! “Hum bach gaye!! Ghar aa gaya!!” Sab darwaze ke paas daude."},
+      {"p":"Par Nancy achanak ruk gayi — uska peetal ka compass seedha ULTA ghoom raha tha!"},
+      {"who":"Nancy","d":"RUKO!! Board ki spelling dekho — saare akshar ULTE likhe hain!!"}
     ]},
     { page: 87, chapter: 'ch5', heading: 'Doosra Dhokha Bacha!', blocks: [
       { p: 'Board pe likha tha: “ЯUPAVAN” — mirror ki tarah ulta!' },
@@ -61,11 +65,12 @@
       { p: 'Talaab ke upar sone ke kamal pe ek behad khoobsurat, raajkumari jaisi Yakshini Queen tair rahi thi. Uske sir par jugnuon ka taj tha.' },
       { who: 'Queen', d: 'Bahut hoshiyaar bachche ho! Par meri nadi paar karne ke liye har team ko ek BILKUL SACHCHA raaz bolna hoga. Jhooth bola toh lakdi ban jaoge!' }
     ]},
-    { page: 89, chapter: 'ch5', heading: 'Harry Ki Sacchai', blocks: [
-      { p: 'Roman ne muskura kar Harry ko aage dhakela — “Harry bhai, bolo apna raaz!”' },
-      { p: 'Harry poora laal ho gaya, uske haath kaamp rahe the.' },
-      { who: 'Harry', tone: 'chillate hue', d: 'HAAN! MUJHE SABSE DARR LAGTA HAI! Andhera, bhoot, chipkali, bijli — SABSE!' },
-      { p: 'Phir wo shaant hoke Rashmika ko dekh kar dheere se bola…' }
+    { page: 89, chapter: "ch5", heading: "Harry Ki Sacchai",
+      blocks: [
+      {"p":"Roman ne Harry ke paas jaakar dheere se kaha, “Kuch real bolna. Hero banne ki zaroorat nahi. Hum yahin hain.”"},
+      {"p":"Harry poora laal ho gaya, uske haath kaamp rahe the."},
+      {"who":"Harry","tone":"chillate hue","d":"HAAN! MUJHE SABSE DARR LAGTA HAI! Andhera, bhoot, chipkali, bijli — SABSE!"},
+      {"p":"Phir wo shaant hoke Rashmika ko dekh kar dheere se bola…"}
     ]},
     { page: 90, chapter: 'ch5', heading: 'Dil Ki Baat', blocks: [
       { who: 'Harry', d: '“Main bas isliye bahadur banne ki acting karta hoon… kyunki Rashmika ke saath ek brave insaan hona chahiye.”' },
@@ -84,19 +89,22 @@
       { sfx: 'WILT...' },
       { p: 'Kisi ne peeche mud kar nahi dekha. Sab saamne chamak rahe registan ke gumbadon ko dekh kar khush ho rahe the.' }
     ]},
-    { page: 93, chapter: 'ch5', heading: 'Khushboo Badal Gayi', blocks: [
-      { p: 'Jaise hi jungle khatam hua, hawa garm aur khushk ho gayi — lekin isme rajnigandha nahi, royal pure itr aur garam peetal ki khushboo thi.' },
-      { p: 'Saamne unche sand-stone ke mehal, chaand wali minaren, aur hawa mein tairte peetal ke chirag chamak rahe the!' }
+    { page: 93, chapter: "ch5", heading: "Khushboo Badal Gayi",
+      blocks: [
+      {"p":"Jaise hi jungle khatam hua, hawa garm aur sookhi ho gayi — lekin isme rajnigandha nahi, royal pure itr aur garam peetal ki khushboo thi."},
+      {"p":"Saamne unche patthar ke mehal, chaand wali minaren, aur hawa mein tairte peetal ke chirag chamak rahe the!"}
     ]},
-    { page: 94, chapter: 'ch5', heading: 'Jinn Sultanat', blocks: [
-      { p: 'Achanak Kabir ke kadam ruk gaye. Uski nazrein upar golden domes pe jam gayi.' },
-      { who: 'Kabir', tone: 'dheere se', d: 'Ye… Jinn Sultanat hai.' },
-      { p: 'Nancy ne hairaani se pucha — “Tumhe kaise pata?”' },
-      { who: 'Kabir', d: 'Meri Nani hamesha kehti thi — Jinn be-dhue ki aag (nar al-samum) se bane hote hain. Unme achhe bhi hote hain aur bure bhi. Aur wo vaade ke pakke hote hain.' }
+    { page: 94, chapter: "ch5", heading: "Jinn Sultanat",
+      blocks: [
+      {"p":"Achanak Kabir ke kadam ruk gaye. Uski nazrein upar golden domes pe jam gayi."},
+      {"who":"Kabir","tone":"dheere se","d":"Ye… Jinn Sultanat hai."},
+      {"p":"Nancy ne hairaani se pucha — “Tumhe kaise pata?”"},
+      {"who":"Kabir","d":"Nani ki stories se. Unmein bhi Jinn ki apni duniya thi. Yahan ka naam board pe likha hai."}
     ]},
-    { page: 95, chapter: 'ch5', heading: 'Hawa Se Utre Pehredaar', blocks: [
-      { p: 'Aasmaan se neeli aag ki poonch wale do bade peetal-armored Jinn guards neeche utre — unki aankhein chaand jaisi chamak rahi thi.' },
-      { who: 'Captain', d: 'RUKO! Tumhare kapdon se ZINDA garmi ki khushboo aa rahi hai! Chalo Qazi Sahab ke darbaar!' }
+    { page: 95, chapter: "ch5", heading: "Hawa Se Utre Pehredaar",
+      blocks: [
+      {"p":"Aasmaan se neeli aag ki poonch wale do bade peetal ka armour pehne Jinn guards neeche utre — unki aankhein chaand jaisi chamak rahi thi."},
+      {"who":"Captain","d":"RUKO! Tumhare kapdon se ZINDA garmi ki khushboo aa rahi hai! Chalo Qazi Sahab ke darbaar!"}
     ]},
     { page: 96, chapter: 'ch5', heading: 'Ch 5 End — Kanoon Ka Shehar', blocks: [
       { p: 'Chudailon se bache, Pishachon se bache, Yakshini se bache — par yahan jaadu nahi, sirf kanoon aur izzat chalegi!' },
@@ -109,12 +117,13 @@
       { p: 'Jinn ka shahar itna khoobsurat tha ki Harry munh khole chalta raha — hawa mein tairte hue kaaleen, chamakte hue masale ke dabbe, aur sone jaise jharokhe.' },
       { p: 'Aur sabse mazedaar — kone pe ek dukan pe board laga tha: “GARAM FLAMING SAMOSA!”' }
     ]},
-    { page: 98, chapter: 'ch6', heading: 'Wish Mat Maangna!', blocks: [
-      { p: 'Harry ki aankhon mein dil chamakne lage.' },
-      { who: 'Harry', d: 'Arre bhai, ek chhoti si wish maang loon? Bas ek teekha samosa aur meethi chutney!' },
-      { p: 'Roman cheekha — “HARRY! Jinn ke saamne ‘WISH’ shabd mat bol!”' },
-      { p: 'Par der ho chuki thi! Dukandaar ne neeli chutki bajayi — aur ek dhua udata samosa seedha Harry ke haath mein aa gaya!' },
-      { sfx: 'POOF! SIZZLE!' }
+    { page: 98, chapter: "ch6", heading: "Wish Mat Maangna!",
+      blocks: [
+      {"p":"Harry ki aankhon mein dil chamakne lage."},
+      {"who":"Harry","d":"Arre bhai, ek chhoti si wish maang loon? Bas ek teekha samosa aur meethi chutney!"},
+      {"p":"Roman ne haath badhaya. “Harry, yahan wish bolna order place karna hai! Pehle price toh—”"},
+      {"p":"Par der ho chuki thi! Dukandaar ne neeli chutki bajayi — aur ek dhua udata samosa seedha Harry ke haath mein aa gaya!"},
+      {"sfx":"POOF! SIZZLE!"}
     ]},
     { page: 99, chapter: 'ch6', heading: 'Dragon Jeebh!', blocks: [
       { p: 'Harry ne ek bite liya — aur agle hi second uske kaanon se chhoti-chhoti aag ki laptein nikal gayi!' },
@@ -122,16 +131,18 @@
       { p: 'Rashmika hans-hans ke dohari ho gayi aur use apni bottle di. Dukandaar bhi muskura ke bola — “20 rupaye hue chhote! Jinn ke market mein udhaar nahi chalta.”' },
       { p: 'Harry ne imaandari se apni jeb se sikka nikal kar de diya.' }
     ]},
-    { page: 100, chapter: 'ch6', heading: 'Qazi Sahab Ka Darbaar', blocks: [
-      { p: 'Mehal ke bade darwaze khule. Andar unche peetal ke sinhasan par Jinn Qazi baithe the — shaant, gambhir aur insaafpasand.' },
-      { who: 'Captain', d: 'Huzoor! Ye insaan 4 ilake paar karke zinda dhadkan aur chori kiya namak leke ghoom rahe hain!' },
-      { who: 'Roman', d: 'Arre sir, wo namak toh Vetaal Kaka ne free sample diya tha!' }
+    { page: 100, chapter: "ch6", heading: "Qazi Sahab Ka Darbaar",
+      blocks: [
+      {"p":"Mehal ke bade darwaze khule. Andar unche peetal ke badi kursi par Jinn Qazi baithe the — shaant, gambhir aur insaafpasand."},
+      {"who":"Captain","d":"Huzoor! Ye insaan 4 ilake paar karke zinda dhadkan aur chori kiya namak leke ghoom rahe hain!"},
+      {"who":"Roman","d":"Sir, gift hai. Vetaal Kaka se mila. Bill nahi diya unhone; ab main customer care kahan dhoondhun?"}
     ]},
-    { page: 101, chapter: 'ch6', heading: 'Nancy Ki Wakaalat', blocks: [
-      { p: 'Qazi Sahab ne shanti se haath uthaya. Poora darbaar chup ho gaya.' },
-      { who: 'Nancy', d: 'Your Honor! Pact of Suleiman ke hisaab se — ek chor aur ek raasta bhatke musafir mein kya farak hota hai?' },
-      { who: 'Qazi', d: 'Niyat. Chor khazana maangta hai; musafir ghar maangta hai.' },
-      { who: 'Nancy', d: 'Hamare bag khali hain! Na sona, na jaadu chori kiya. Hum bas apni Dadi ke ghar wapas jaana chahte hain!' }
+    { page: 101, chapter: "ch6", heading: "Nancy Ki Wakaalat",
+      blocks: [
+      {"p":"Qazi Sahab ne shanti se haath uthaya. Poora darbaar chup ho gaya."},
+      {"who":"Nancy","d":"Sir, bahar aapke city rules padhe. Chor aur raasta bhatke musafir ka case alag hota hai, right?"},
+      {"who":"Qazi","d":"Niyat. Chor khazana maangta hai; musafir ghar maangta hai."},
+      {"who":"Nancy","d":"Hum raasta bhatke hain. Namak gift mila, samosa khareeda. Kisi ki cheez churaayi nahi. Bas ghar jaana hai."}
     ]},
     { page: 102, chapter: 'ch6', heading: 'Exhibit A — Parle-G', blocks: [
       { p: 'Harry ne seedha apna pichka hua Parle-G packet upar utha diya.' },
@@ -142,27 +153,31 @@
       { p: 'Darbaar ke beech farsh pe chandi aur sone ki ek gol lakeer chamakne lagi — “Silver Seal of Peace.”' },
       { who: 'Qazi', d: 'Jo aatma jhooth ya bure iraade se bani hogi, is chandi pe kadam rakhte hi jal jayegi. Paanchon chal ke dikhao.' }
     ]},
-    { page: 104, chapter: 'ch6', heading: 'Chaar Saaf Dil', blocks: [
-      { p: 'Roman pehle chala — kuch nahi hua. Phir Nancy — shanti se chamak uthi. Rashmika — bilkul safe. Harry — aankh band karke chal pada aur hansi mein cheekha: “Main shuddh insaan hoon!!”' },
-      { sfx: 'HUMMM... PURE!' }
+    { page: 104, chapter: "ch6", heading: "Chaar Saaf Dil",
+      blocks: [
+      {"p":"Roman, Nancy aur Rashmika ne seal paar ki. Kuch nahi hua. Harry aankhein band karke chala aur bola, “Pass! Life mein pehli baar bina guess kiye!”"},
+      {"sfx":"HUMMM... PURE!"}
     ]},
     { page: 105, chapter: 'ch6', heading: 'Ab Baari Thi…', blocks: [
       { p: 'Chaar dost chandi ke ghere ke andar khade the. Qazi ne aage badhne ka ishara kiya — “Aakhiri ladke, ab tum.”' },
       { p: 'Poore darbaar ki nazrein green jacket wale Kabir pe tik gayi.' }
     ]},
-    { page: 106, chapter: 'ch6', heading: 'Bahaana', blocks: [
-      { p: '‘Kabir’ ghere se theek ek inch peeche ruk gaya aur achanak jhuk ke apna saaf-suthra joota pakad liya.' },
-      { who: 'Kabir', d: 'Arre yaar, shoelace phans gaya! Waise Qazi sahab, chaar logo ne toh prove kar hi diya na!' },
-      { p: 'Qazi khush hoke muskura rahe the — unka dhyan chaaron ki taraf chala gaya.' }
+    { page: 106, chapter: "ch6", heading: "Bahaana",
+      blocks: [
+      {"p":"‘Kabir’ ghere se theek ek inch peeche ruk gaya aur achanak jhuk ke apna saaf-suthra joota pakad liya."},
+      {"who":"Kabir","d":"Arre yaar, shoelace phans gaya! Waise Qazi sahab, chaar logo ne toh prove kar hi diya na!"},
+      {"p":"Kabir ne jhukte hue apni shadow ko ghere ke doosre side bhej diya. Qazi ki nazar ek pal ke liye us jhoothe chehre par tik gayi."}
     ]},
-    { page: 107, chapter: 'ch6', heading: 'Late Blink!', clueId: 'c3', blocks: [
-      { p: 'Side se ghoom kar Kabir chaaron ke paas aa gaya — ek baar bhi chandi ki lakeer pe pair rakhe bina!' },
-      { p: 'Sirf farsh ki chamakti peetal ki tile mein ek bhayanak cheez hui: jab Kabir ne palkein jhapkayi, toh neeche uske reflection ne poora aadha second LATE aankh jhapkayi!' }
+    { page: 107, chapter: "ch6", heading: "Late Blink!", clueId: "c3",
+      blocks: [
+      {"p":"Usi pal asli pairon se Kabir side waale chhote gap se andar aa gaya. Usne chandi ki line chhui hi nahi. Shadow wapas uske pairon se jud gayi."},
+      {"p":"Sirf farsh ki chamakti peetal ki tile mein ek bhayanak cheez hui: jab Kabir ne palkein jhapkayi, toh neeche uske reflection ne poora aadha second LATE aankh jhapkayi!"}
     ]},
-    { page: 108, chapter: 'ch6', heading: 'Samosa Wali Imaandari Ka Inaam', blocks: [
-      { p: 'Qazi Sahab ne muqadma kharij kar diya aur Harry ko ek chhota chamakta hua peetal ka chirag (lamp) diya.' },
-      { who: 'Qazi', d: 'Jo samosa ke 20 rupaye na maare, usse zyada imaandaar kaun! Isme be-dhue ki Jinn fire hai. Mushkil mein ek baar phenkna.' },
-      { who: 'Harry', d: 'Wah! Iska naam main ‘Lampu’ rakhunga!' }
+    { page: 108, chapter: "ch6", heading: "Samosa Wali Imaandari Ka Inaam",
+      blocks: [
+      {"p":"Qazi Sahab ne case band kar diya aur Harry ko ek chhota chamakta hua peetal ka chirag (lamp) diya."},
+      {"who":"Qazi","d":"Jo samosa ke 20 rupaye na maare, usse zyada imaandaar kaun! Isme be-dhue ki Jinn fire hai. Mushkil mein ek baar phenkna."},
+      {"who":"Harry","d":"Wah! Iska naam main ‘Lampu’ rakhunga!"}
     ]},
     { page: 109, chapter: 'ch6', heading: 'Ifrit Ka Hamla!', blocks: [
       { p: 'Tabhi darbaar ke darwaze dhadaam se toote! Ek gussa wala laal-aag Ifrit bounty hunter andar kooda.' },
@@ -170,10 +185,11 @@
       { who: 'Ifrit', d: 'Qazi! Poora Pretlok in paanch bodies ke liye sona de raha hai! Mujhe do!' },
       { p: 'Qazi do guna bade hoke garje: “Ye mere mehmaan hain! Chhu kar toh dikha!”' }
     ]},
-    { page: 110, chapter: 'ch6', heading: 'Mirror Tunnel', blocks: [
-      { p: 'Guards ne sinhasan ke peeche ek chamakte peetal ke sheeshe wali tunnel khol di.' },
-      { who: 'Captain', d: 'Bhaago! Seedha Realm V — Brahmarakshas Library!' },
-      { p: 'Sab daude — peeche wo rogue Ifrit aag ki gole phenkta hua aa raha tha!' }
+    { page: 110, chapter: "ch6", heading: "Mirror Tunnel",
+      blocks: [
+      {"p":"Guards ne badi kursi ke peeche ek chamakte peetal ke sheeshe wali tunnel khol di."},
+      {"who":"Captain","d":"Bhaago! Seedha Realm V — Brahmarakshas Library!"},
+      {"p":"Sab daude — peeche wo rogue Ifrit aag ki gole phenkta hua aa raha tha!"}
     ]},
     { page: 111, chapter: 'ch6', heading: 'Light Ka Logic', blocks: [
       { p: 'Tunnel mein har taraf angled brass sheeshe lage the.' },
@@ -190,11 +206,12 @@
       { p: 'Oopar tak unchi shelves — aur hawa mein tairte hue taad-patra (palm-leaf) ke panne.' },
       { who: 'Harry', d: 'Yaar, mar ke bhi library?! Exam yahan bhi peecha nahi chhodta!' }
     ]},
-    { page: 114, chapter: 'ch6', heading: 'Ch 6 End — Aawaz Mat Karna!', blocks: [
-      { p: 'Jaise hi Harry bola — saare udte hue panne hawa mein jam gaye! Har deewar se ek hi aawaz aayi…' },
-      { sfx: 'SHHHHHHHHH!!' },
-      { p: 'Aur saamne deewar pe likha tha: “Ghamand se bhara gyaan ek shraap hai. Raat ko sheeshe mein mat dekhna.”' },
-      { sfx: 'END OF CHAPTER 6' }
+    { page: 114, chapter: "ch6", heading: "Ch 6 End — Aawaz Mat Karna!",
+      blocks: [
+      {"p":"Jaise hi Harry bola — saare udte hue panne hawa mein jam gaye! Har deewar se ek hi aawaz aayi…"},
+      {"sfx":"SHHHHHHHHH!!"},
+      {"p":"Deewar par do lines likhi thi: “Sab yaad hona, sab samajhna nahi hota. Aur library ke covered mirrors mat kholna.”"},
+      {"sfx":"END OF CHAPTER 6"}
     ]}
   ];
 

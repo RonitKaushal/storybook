@@ -1,64 +1,64 @@
-/* Real Indian Ghost Knowledge, Beliefs & Remedies — Researched Reference */
+/* PRETLOK fictional world rules — magic applies only inside Pretlok. */
 window.PRETLOK_LORE = [
   {
-    name: 'Achanak Itr / Rajnigandha Ki Khushboo',
-    tag: 'Classic Sign',
-    fact: 'India ke kai hisson mein maana jaata hai ki agar sunsaan jagah ya raat ko bina kisi phool ya bottle ke achanak tez itr, chameli (jasmine) ya rajnigandha ki khushboo aaye, toh aas-paas koi spirit ya jinn maujood hota hai.'
+    "name": "Khushboo Wala Signal",
+    "tag": "Pretlok rule",
+    "fact": "Pretlok mein bina source ke chameli ki khushboo copied-voice trap ka signal ho sakti hai. Human world mein perfume ki smell is rule ka hissa nahi."
   },
   {
-    name: 'Raat Ko Seeti Bajana (Whistling)',
-    tag: 'Village Taboo',
-    fact: 'Buzurg hamesha mana karte hain ki raat ko ghar ke andar ya bahar seeti mat bajao — kehte hain seeti ki awaaz bhatakti aatmaon ko seedha apni taraf bulaati hai.'
+    "name": "Seeti Aur Awaaz",
+    "tag": "Pretlok rule",
+    "fact": "Pretlok ke Pishach awaaz se shikar dhoondhte hain. Unke ilake mein shor mat karo. Human world ki seeti koi ghost summon nahi karti."
   },
   {
-    name: '3 Baar Naam Bulaana',
-    tag: 'Trickster Rule',
-    fact: 'Purani belief hai ki raat ko koi achanak tumhara naam 3 baar bulaye (khaas kar kisi jaane-pehchaane insaan ki awaaz mein), toh turant jawaab mat do aur mud kar mat dekho.'
+    "name": "Copy Wali Awaaz",
+    "tag": "Pretlok rule",
+    "fact": "Pretlok ke kuch shikari jaane-pehchaane logon ki voice copy karte hain. Naam sun kar bhaagne se pehle check karo ki asli dost kahan hai."
   },
   {
-    name: 'Chauraha (Four-Way Crossroads)',
-    tag: 'Hotspot',
-    fact: 'Aadhi raat ko chauraha sabse khatarnaak maana jaata hai. Wahan pade nimbu-mirchi, sikke ya khaane par pair rakhna mana hota hai taaki kisi ki utaari hui bala saath na lag jaaye.'
+    "name": "Chauraha Aur Billi",
+    "tag": "Story rule",
+    "fact": "Chauraha ya kaali billi apne aap mein bad luck nahi. Pretlok mein bhi danger ko uske actual signs se pehchaano."
   },
   {
-    name: '3:00 AM — Kutto Ka Rona',
-    tag: 'Bhoot Ka Waqt',
-    fact: 'Raat 3 se 4 baje ko log “bhoot ka waqt” kehte hain. Maana jaata hai kutte aur ullu wo cheezein dekh sakte hain jo insaan ki aankhein nahi dekh paatin — isliye unka lamba rona warning maana jaata hai.'
+    "name": "Pretlok Ka Waqt",
+    "tag": "World rule",
+    "fact": "Pretlok mein ghadi ruk ya jump kar sakti hai. Human world mein 3 AM ko koi special ghost power nahi milti."
   },
   {
-    name: 'Aaina (Mirror At Night)',
-    tag: 'Portal Belief',
-    fact: 'Purani kahaniyon mein kaha jaata hai ki raat ko andhere mein sheeshe ke saamne mat khade raho — kai gharon mein raat ko sheeshe kapde se dhak diye jaate hain.'
+    "name": "Covered Mirrors",
+    "tag": "Library rule",
+    "fact": "Library ke marked mirrors Pretlok ke doosre kamron tak khulte hain. Kapda unhe band rakhta hai. Human world ke mirrors ordinary mirrors hain."
   },
   {
-    name: 'Lohe Ki Keel & Sendha Namak',
-    tag: 'Protection',
-    fact: 'Loha (iron) aur mota namak (rock salt) aur rai (mustard seeds) India ke sabse puraane protective upay hain — maana jaata hai spirits lohe aur namak ke ghere ko paar nahi kar sakte.'
+    "name": "Neela Namak Aur Iron Seal",
+    "tag": "Pretlok tools",
+    "fact": "Vetaal ka neela namak shadows ko seal karta hai. Marked doors par iron locks shikariyon ko rokte hain. Yeh fictional Pretlok tools hain, ghar ke protective remedies nahi."
   },
   {
-    name: 'Nimbu-Mirchi & Kapoor / Loban',
-    tag: 'Home Remedies',
-    fact: 'Darwaze par 1 nimbu + 7 hari mirch buri nazar (nazar) aur negative energy door rakhti hai. Shaam (sandhya kaal) ko kapoor aur loban jalane se ghar ka mahaul shuddh hota hai.'
+    "name": "Nimbu-Mirchi Aur Kapoor",
+    "tag": "Human world",
+    "fact": "Kahani mein in cheezon se human world mein koi magic nahi hota. Dadi ka evening routine unki personal aadat hai."
   },
   {
-    name: 'Peepal & Imli (Tamarind) Ka Ped',
-    tag: 'Tree Lore',
-    fact: 'Peepal pavitra hai par raat ko uske neeche akele jaane ya sone se roka jaata hai. Science bhi kehti hai raat ko bade pedon ke neeche oxygen kam aur bhaari CO2 milti hai, jisse saans ghotne jaisa feel ho sakta hai.'
+    "name": "Peepal Wala Gate",
+    "tag": "Boundary rule",
+    "fact": "Sirf special seven-line arch Pretlok ka raasta hai. Usko paar karne ke baad magic shuru hota hai. Har Peepal ka ped gate nahi."
   },
   {
-    name: 'Cold Spot & Ulta Pair',
-    tag: 'Presence Sign',
-    fact: 'Achanak ek jagah barf jaisi thand lagna (“cold spot”) aur peeche ki taraf ghoome hue pair (ulta pair) — ye dono South Asian ghost stories ke sabse famous signs hain.'
+    "name": "Cold Spot Aur Ulte Pair",
+    "tag": "Pretlok signs",
+    "fact": "Pretlok mein unnatural thand aur ulte pair kuch creatures ki pehchaan hain. Human world ki ordinary thandi hawa ghost evidence nahi."
   },
   {
-    name: 'Jinn (Nar al-Samum)',
-    tag: 'Islamic Belief',
-    fact: 'Islamic tradition ke mutabik Jinn be-dhue ki aag se bane hain — unki apni duniya, free will (achhe aur bure dono), kanoon aur izzat hoti hai.'
+    "name": "Jinn Sultanat",
+    "tag": "Fictional realm",
+    "fact": "Is story ke Jinn shehar ke apne guest rules, court aur magical seals hain. Yeh fictional world-building hai, religious teachings ka guide nahi."
   },
   {
-    name: 'Vikram–Betaal & Brahmarakshas',
-    tag: 'Classical Lore',
-    fact: 'Betaal apni chatur paheliyon ke liye famous hai, aur Brahmarakshas ek aise vidwaan ki aatma hai jo ghamand ke shraap se tabhi azaad hota hai jab use sachcha gyaan aur vinamrata mile.'
+    "name": "Vetaal Aur Library Keeper",
+    "tag": "Fictional characters",
+    "fact": "Vetaal Kaka gatekeeper hain. Brahmarakshas memory aur knowledge ke tests leta hai. Dono folklore-inspired fictional characters hain."
   }
 ];
 

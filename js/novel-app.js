@@ -45,7 +45,7 @@
         <h1>PRETLOK</h1>
         <p class="sb-cover-sub">The Seven Realms of the Dead</p>
         <img src="assets/roman.jpg" alt="Pretlok" class="sb-cover-art" onerror="this.style.display='none'" />
-        <p class="sb-cover-desc">Paanch dost. Ek Amavasya ki raat. Asli Indian ghost knowledge. Bas neeche scroll karte jao aur padhte raho.</p>
+        <p class="sb-cover-desc">Paanch dost. Saat ghost-world ilake. Ek smart plan… aur Harry. Simple Hinglish mein horror, comedy aur dosti.</p>
       </section>`);
       return;
     }
