@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>PRETLOK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/minimal.css" />
+</head>
+<body>
+  <!-- Thin Reading Progress Bar -->
+  <div class="progress-rail" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+
+  <!-- Minimal Floating Top Bar (iPhone Safe-Area Ready) -->
+  <header class="min-header" id="min-header">
+    <span class="min-brand">PRETLOK</span>
+    <div class="mh-actions">
+      <button type="button" id="btn-toc" class="min-btn" aria-label="Chapters" aria-controls="chapter-drawer">Chapters</button>
+      <button type="button" id="btn-aa" class="min-btn aa-btn" aria-label="Text size and theme" aria-controls="aa-sheet">Aa</button>
+    </div>
+  </header>
+
+  <!-- Continuous Full-Book Reading Flow (NO Next/Prev buttons) -->
+  <main class="story-wrap" id="story-wrap"></main>
+
+  <!-- Minimal Chapters Drawer -->
+  <dialog class="sheet-dlg" id="chapter-drawer" aria-label="Chapters">
+    <div class="sheet-head">
+      <h2>Chapters</h2>
+      <form method="dialog"><button class="min-btn" aria-label="Close" autofocus>Done</button></form>
+    </div>
+    <ul class="toc-list" id="toc-list"></ul>
+  </dialog>
+
+  <!-- Minimal One-Thumb Aa Reading Sheet -->
+  <dialog class="sheet-dlg compact" id="aa-sheet" closedby="any" aria-label="Reading settings">
+    <div class="sheet-head">
+      <h2>Reading</h2>
+      <form method="dialog"><button class="min-btn" aria-label="Close" autofocus>Done</button></form>
+    </div>
+    <div class="aa-body">
+      <div class="aa-row">
+        <span>Theme</span>
+        <div class="aa-group">
+          <button type="button" class="pill" data-theme-set="dark">Black</button>
+          <button type="button" class="pill" data-theme-set="soft">Soft</button>
+          <button type="button" class="pill" data-theme-set="light">White</button>
+        </div>
+      </div>
+      <div class="aa-row">
+        <span>Size (<strong id="size-val">21px</strong>)</span>
+        <div class="aa-group">
+          <button type="button" class="pill" id="font-dec">A−</button>
+          <button type="button" class="pill" id="font-inc">A+</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script>window.PRETLOK_NOVEL = []; window.PRETLOK_BOOK_CHAPTERS = [];</script>
+  <script src="js/novel/lore.js"></script>
+  <script src="js/novel/part1.js"></script>
+  <script src="js/novel/part2.js"></script>
+  <script src="js/novel/part3.js"></script>
+  <script src="js/novel/part4.js"></script>
+  <script src="js/novel/part5.js"></script>
+  <script src="js/novel-app.js"></script>
+</body>
+</html>
