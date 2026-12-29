@@ -1,54 +1,64 @@
-# PRETLOK — The Seven Realms of the Dead (200-Page Hinglish Story Book)
+# PRETLOK — The Seven Realms of the Dead
 
 ## Page 1
 
 ## Page 2 — Kahani Shuru Karne Se Pehle
 
-Paanch college friends. Ek purani haveli. Aur ek aisi duniya jahan bhoot insaan ko dekh kar bhaagte hain. Problem? Kuch bhoot bhaagte nahi… peeche pad jaate hain.
+Paanch college friends Goa mein chhutti manaane aaye hain. Ek purana ghar aur ek missing notebook unhe Pretlok tak le jaayegi.
 
-Kahani simple Hinglish mein hai — thodi Hindi, thodi English, bilkul doston ki late-night baat jaisi. Hansi bhi aayegi, aur kabhi lagega ki light on hi rehne do.
+Roman aur Nancy Catholic siblings hain. Harry aur Rashmika Hindu hain, aur Kabir Muslim hai. Sab college friends hain. Unki beliefs apni jagah hain. Is kahani ka supernatural system sirf fictional Pretlok mein kaam karta hai.
 
-> **Is kahani ka rule:** Hindu myths aur doosri lok-kahaniyon se inspired saare supernatural rules sirf fictional Pretlok mein kaam karte hain. Human world mein seeti, ped, namak, nimbu-mirchi ya pooja kisi bhoot ko bulaate ya bhagaate nahi. Dono duniya ko jodne wala haveli ka gate is story ka fictional raasta hai; magic uski Pretlok wali side par hi chalta hai.
+> **Is kahani ka rule:** Saligao ki local stories se inspired fiction. Christaline ke bargad ki kahani ek local legend hai. Pretlok ka gate aur uske rules invented hain. Human world mein kisi totke, ped ya religious practice se magic activate nahi hota.
 
 ## Page 3 — Hamare Paanch Dost
 
-Roman — Nancy ka bhai. Light brown skin, sharp dimaag aur har situation mein ek funny comment ready. Dadi ki purani Pretlok diary itni baar padhi hai ki use saat ilakon ke rules yaad hain. Gyaan jhaadne se zyada use problem solve karna pasand hai. Rules jaanta hai, lekin saamne wala sach bol raha hai ya acting kar raha hai — ye use bhi samajhna padta hai.
+Roman — Nancy ka bhai. Funny, sharp aur Grandpa ki folklore notebook ka expert. Doston ki help ke liye rules yaad rakhta hai.
 
-Nancy — Roman ki behan. Seedhi baat karti hai, details notice karti hai aur har plan ka weak point pakad leti hai. Roman ko rules yaad hain; Nancy check karti hai ki unhe kaise use karein.
+Nancy — Roman ki behan. Practical aur observant. Roman ke rules ko evidence se check karti hai.
 
-Kabir — Smart Muslim dost. Bhoot-woot pe bilkul vishwas nahi karta. Uska manna hai ki raat ko sab hawa aur imagination ka khel hota hai.
+Kabir — Muslim dost. Har cheez ka logical explanation dhoondhta hai.
 
 ## Page 4 — Harry Aur Rashmika
 
-Harry — Group ka sabse bada darpok! Chipkali se bhi darr ke kursi pe chadh jaata hai. Par Rashmika ke saamne hero banne ke chakkar mein kuch bhi maan leta hai, bina logic lagaye.
+Harry — Hindu dost. Rashmika ko impress karne ki koshish karta hai. Roman use mazaak mein Jhatu bulaata hai.
 
-Rashmika — Nancy ki best friend. Warm, funny aur logon ki feelings jaldi samajh leti hai. Zaroorat padne par sabse pehle help karti hai. Harry ko woh pasand hai; uski overacting bhi usse chhupti nahi.
+Rashmika — Hindu aur Nancy ki best friend. Caring, funny aur logon ki feelings jaldi samajhti hai.
 
-Warning: Is book mein 6 chhote clues chhupe hue hain. Dhyaan se padhna — asli twist aapke hosh uda dega.
+Is book mein chhe clues chhupe hain. Dhyaan se dekhna.
 
 ## Page 5 — Garmi Ki Chhutti
 
-May 2027 ki shaam thi. Gujarat ke chhote se gaon Navapur mein dhoop dheere-dheere dhal rahi thi. Galiyon mein sookhi mitti aur garam masala chai ki khushboo ghuli hui thi.
+May 2027 ki shaam thi. Saligao, Goa mein dhoop dheere-dheere dhal rahi thi. Laal mitti ki galiyon ke paas coconut palms aur purane tiled roofs dikh rahe the.
 
-Roman aur Nancy ke purane ghar ke aangan mein chaarpai aur plastic ki kursiyan lagi thi. Paanchon dost college ki chhuttiyon mein 4 din ke liye aaye the — bilkul chill karne.
+Roman aur Nancy ke family house ke balcão par kursiyan lagi thi. Unke college friends Harry, Rashmika aur Kabir chaar din ke liye aaye the.
 
-**ROMAN:** “Guys, sach batao — Goa jaane se better ye gaon nahi hai? Na traffic, na assignment, bas Dadi ke haath ka dhokla!”
+**ROMAN:** “Congratulations, tum log actual Goa pahunch gaye. Tumhara group chat dekh ke laga tha retirement trip hoga.”
+
+**NANCY:** “Welcome to Goa! Aur haan, airport se seedha beach nahi jaayenge. Pehle ghar. Mummy ne mujhe already teen baar call kiya hai.”
 
 **KABIR:** “Haan bhai, jab tak phone mein 4G chal raha hai, sab swarg hai.”
 
-## Page 6 — Dadi Ka Evening Routine
+## Page 6 — Grandma Ka Evening Routine
 
-6:45 baje Dadi ne aangan mein kapoor aur loban jalaya. Nancy ne dhue se bachne ke liye apni kursi thodi side kar li.
+**NANCY:** “Harry, sunglasses utaar. Ghar ke andar bhi photoshoot karna hai kya?”
 
-**NANCY:** “Dadi, shaam ka routine start?”
+6:45 baje Grandma ne aangan mein kapoor aur loban jalaya. Nancy ne dhue se bachne ke liye apni kursi thodi side kar li.
 
-**DADI:** “Haan beta. Mujhe iski khushboo achhi lagti hai. Din khatam, ab araam.”
+**NANCY:** “Roman, guest room ki chaabi tere paas thi. Apni pockets check kar.”
+
+**GRANDMA:** “Haan beta. Mujhe iski khushboo achhi lagti hai. Din khatam, ab araam.”
 
 **HARRY:** “Aur bhoot?”
 
 **ROMAN:** “Unka yahan koi appointment nahi hai. Tu chai pakad, thandi ho rahi hai.”
 
+**NANCY:** “Roman, guest room ki chaabi tere paas thi. Mujhe kyun poochh raha hai? Apni pockets check kar.”
+
+**NANCY:** “Roman, guest room ki chaabi tere paas thi. Apni pockets check kar.”
+
 ## Page 7 — Harry Aur Chipkali
+
+**NANCY:** “Harry! Rashmika ne shirt ki tareef kya kar di, tu toh wedding photos ke poses practice karne laga.”
 
 Rashmika apna phone dekh kar muskura rahi thi. Uske theek bagal mein Harry baitha tha — chaati chauri karke, jaise koi army commando ho.
 
@@ -62,45 +72,47 @@ Harry 1 second mein seedha plastic ki kursi pe khada ho gaya. Rashmika zor se ha
 
 **HARRY:** “Wo… main height check kar raha tha! Floor pe baith ke bor ho gaya tha.”
 
-## Page 8 — Dadi Ki Warning
+## Page 8 — Grandma Ki Warning
 
-Aangan ka purana bulb jhapka. Nancy ne loose switch dabaya toh roshni theek ho gayi. Dadi ne chai rakh kar sabki taraf dekha.
+**NANCY:** “Kabir, tu itinerary bana. In dono ko chhod diya toh hum sunset dekhne subah nikalenge.”
 
-**DADI:** “Ek baat dhyaan se sun lo bachcho. Aaj Amavasya hai — poore mahine ki sabse kaali raat.”
+Aangan ka purana bulb jhapka. Nancy ne loose switch dabaya toh roshni theek ho gayi. Grandma ne chai rakh kar sabki taraf dekha.
 
-**DADI:** “Shamshan ke peeche Desai Haveli hai. Uski seedhiyan tooti hain. Aur uske neeche wale band raaste ke baare mein jo diary mein likha hai… usse mazaak mat samajhna.”
+Grandma ne chai rakh kar sabki taraf dekha.
+
+**GRANDMA:** “Shamshan ke peeche purana Casa Vale ghar hai. Uski seedhiyan tooti hain. Aur uske neeche wale band raaste ke baare mein jo diary mein likha hai… usse mazaak mat samajhna.”
 
 Kabir ne chai ka cup neeche rakha aur halki si muskaan di.
 
-**KABIR:** “Dadi, aap bhi na! Pure gaon ke bachchon ko darane ka purana formula hai ye.”
+**KABIR:** “Grandma, aap bhi na! Pure gaon ke bachchon ko darane ka purana formula hai ye.”
 
 ## Page 9 — Haveli Ka Raaz
 
-Dadi ne Kabir ki taraf dekha. Unki aawaz ab bilkul dheemi, thandi thi.
+Grandma ne Kabir ki taraf dekha. Unki aawaz ab bilkul dheemi, thandi thi.
 
-**DADI:** “Main mazaak nahi kar rahi, Kabir beta. 40 saal pehle wahan ek aadmi raat ko gaya tha. Subah uske sirf joote mile… haveli ke bahar, ulte rakhe hue.”
+**GRANDMA:** “Main mazaak nahi kar rahi, Kabir beta. 40 saal pehle wahan ek aadmi raat ko gaya tha. Subah uske sirf joote mile… haveli ke bahar, ulte rakhe hue.”
 
-**ROMAN:** “Ulte joote se kuch prove nahi hota, Dadi. Par diary wala band raasta isi haveli mein hai? Woh map toh aapne mujhse bhi chhupa rakha tha.”
+**ROMAN:** “Grandma ki Christaline wali story yaad hai. Local legend hai. Par notebook wala raasta isi ghar mein hai na?”
 
-**DADI:** “Haan. Peepal ki jadon ke paas ek purana arch hai. Kahani kehti hai aaj ki raat uske paar Pretlok ka raasta milta hai. Isliye mana kar rahi hoon.”
+**GRANDMA:** “Haan. Purane ghar ke paas bargad ki jadon mein ek arch hai. Notebook mein uska sketch tha. Wahan mat jaana.”
 
 ## Page 10 — Science Vs Kahaniyan
 
-Dadi sone gayi toh Kabir ne apna cup table par rakha.
+Grandma sone gayi toh Kabir ne apna cup table par rakha.
 
 **KABIR:** “Purani building, andhera, ajeeb awaazein. Logon ne story bana di hogi.”
 
-**NANCY:** “Ho sakta hai. Par guess ko proof mat bol. Tooti building ka risk toh waise bhi real hai.”
-
-**ROMAN:** “Fair. Ped bechara apna kaam kar raha hai, usko villain mat banao. Bas gate bahar se dekhte hain. Kuch weird laga toh seedha return.”
+**ROMAN:** “Haan, main Catholic hoon. Ghost stories padhne ke liye religion change thodi karna padta hai. Tu murder documentaries dekhta hai, police ne appointment letter bheja?”
 
 Roman ne baat casual rakhi, par diary ka adhoora map uske dimaag se nikal nahi raha tha.
+
+**NANCY:** “Ek minute. Is page ka corner phata hua hai. Dekh, yahan se kisi ne poora section nikaala hai.”
 
 ## Page 11 — Roman Ka Shaitani Plan
 
 Sabne dekha Harry chup-chaap apna phone scroll kar raha tha, paseena poonchhte hue.
 
-**ROMAN:** “Harry, chalna hai toh apne liye chal. Rashmika ko impress karne ke chakkar mein haveli ka rent mat bhar dena.”
+**ROMAN:** “Harry, Rashmika ko impress karne ke liye jaan mat de. Usne brave ladka bola tha, late ladka nahi.”
 
 **RASHMIKA:** “Sach mein. Darr lag raha hai toh bol sakte ho. Koi bravery ka interview nahi le raha.”
 
@@ -114,13 +126,13 @@ Roman ne Nancy ko dekh kar aankh maari. Match set ho chuka tha.
 
 ## Page 12 — 11:45 PM — Mission Packing
 
-Dadi ke kharraate hall mein goonj rahe the. Paanchon ne chupke se bag pack kiya.
+Grandma so gayi thi. Paanchon ne chupke se torch aur paani bag mein rakha.
 
 Roman ne torch ke saath ek chhoti si thaili mein sendha namak, thodi rai aur ek lohe ki keel rakh li.
 
-**NANCY:** “Tu picnic pe ja raha hai ya sabzi banaane? Namak aur rai kyun?”
+**NANCY:** “Sab sun lo. Torch, shoes aur charged phone. Harry, teri perfume bottle emergency supplies mein count nahi hoti.”
 
-**ROMAN:** “Diary ki packing list hai. Pretlok ke andar inka use hai; yahan namak bas namak hai. Waise chips bhi rakh le — unka use dono jagah samajh aa raha hai.”
+**ROMAN:** “Diary ki packing list hai. Pretlok ke andar kaam aayegi. Yahan namak se bas taste badhega. Chips bhi rakh le. Emergency mein main bhookha smart nahi reh paata.”
 
 Harry ne apni bag mein ek steel ka chamach rakh liya. Kabir has-has ke lotpot ho gaya.
 
@@ -130,7 +142,7 @@ Gaon ki galiyan 11:55 baje bilkul shaant thi. Chaand poora gayab tha — aasman 
 
 Gali khatam hote hi ek sunsaan chauraha aaya. Beech mein ek nimbu, saat kaati hui mirchein, aur kuch sikke pade the.
 
-**ROMAN:** “Side se chalo, Harry. Mirchi pe phisla toh bhoot nahi, hum uthayenge.”
+**ROMAN:** “Side se chal. Mirchi pe phisla toh seedha bum lagega.”
 
 **KABIR:** “Bhai, sabzi mandi giri hogi kisi ki.”
 
@@ -142,7 +154,7 @@ Harry jeb mein haath daal kar movie hero jaisi chaal chal raha tha. Phir usne se
 
 *— PHEEEEW... —*
 
-**ROMAN:** “Bhai, stealth mission pe aaye hain. Apna entry music kyun baja raha hai?”
+**ROMAN:** “Bhai, stealth mission hai. Tu apni entry ki reel ka audio kyun de raha hai?”
 
 Door khet ki taraf se waisi hi seeti sunai di. Harry ki chaal turant normal ho gayi.
 
@@ -152,7 +164,7 @@ Sab ruk gaye. Nancy ne khet ki taraf torch ghumayi. Ek chowkidar ne torch utha k
 
 **RASHMIKA:** “Oh. Koi hai wahan.”
 
-**ROMAN:** “Haan, night shift wala insaan. Harry ne bina baat uska duet start kar diya.”
+**ROMAN:** “Chowkidar hai. Tune seeti maari, usne reply kar diya. Teri crush se better response time hai uncle ka.”
 
 **HARRY:** “Main bas check kar raha tha ki security active hai.”
 
@@ -164,7 +176,7 @@ Achanak ek kaala kutta raaste ke beech khada hoke lamba, dardnaak rone laga.
 
 *— AWOOOOOO... —*
 
-**ROMAN:** “Kutte ko space do. Aur Harry, har awaaz pe background mein horror music mat chala. Abhi hum apni duniya mein hain.”
+**ROMAN:** “Kutte ko space de. Har bhonk ghost alert nahi hota. Ho sakta hai teri outfit pe opinion ho.”
 
 **HARRY:** “Bhai… hum wapas chal ke Ludo khel lein? Please? Meri mummy bula rahi hongi… sapne mein!”
 
@@ -174,15 +186,15 @@ Shamshan ke baad raasta neeche utarta tha. Ek purani paani ki tanki ke paas hawa
 
 **HARRY:** “Cold spot! Diary wala?”
 
-**ROMAN:** “Nahi. Har thandi hawa ka ghost connection nahi hota. Pretlok ka cold spot alag hota hai — pehle gate toh mile.”
+**ROMAN:** “Hawa thandi hai, Harry. Har baar goosebumps aaye toh bhoot nahi hota. Kabhi electricity ka bill dekh ke bhi aa jaate hain.”
 
 Nancy ne torch aage ki. Dhundhle andhere mein haveli ka gate dikh raha tha.
 
-## Page 18 — Desai Haveli
+## Page 18 — purana Casa Vale ghar
 
-Aur tab saamne dikhi — Old Desai Haveli. Tooti hui mehraab, zang laga loha ka gate, aur chhat ke beech se nikla hua ek danav jaisa bada Peepal ped.
+Saligao ki ek sunsaan lane ke end par purana Casa Vale ghar tha. Is fictional ghar ki laterite walls aur laal tiled roof par bel chadhi thi. Balcao ke paas ek bada bargad tha.
 
-Haveli ke upar hawa se Peepal ke patte hil rahe the. Neeche tooti deewaron ke beech zameen par sookhe patte pade the.
+Ghar ke upar hawa se bargad ke patte hil rahe the. Neeche tooti deewaron ke beech zameen par sookhe patte pade the.
 
 **KABIR:** “Chalo, selfie lo aur wapas. Dekh liya tumhara ‘bhoot bangle’.”
 
@@ -190,17 +202,15 @@ Andar, jadon ke paas, diary ke sketch jaisa patthar ka arch tha. Uske beech se s
 
 ## Page 19 — Boundary Ke Us Paar
 
-Roman ne diary ka chhota sketch nikala. Arch ke neeche bana saat lakeeron ka nishaan bilkul match kar raha tha.
+Roman ne Grandpa ki notebook ka sketch nikala. Arch ke neeche saat lakeeron ka nishaan match kar raha tha.
 
-**ROMAN:** “Mil gaya. Is line ke us paar Pretlok ki boundary hai. Sab saath rehna. Koi solo adventure nahi.”
+**ROMAN:** “Seven-line mark. Notebook mein tha. Sab mere paas aao. Is line ke us paar Pretlok hai. Alag nahi hona, solo trip kisi aur weekend karna.”
 
-Paanchon ne arch paar kiya. Peeche gaon ki awaaz ekdum band ho gayi. Unke saamne ab haveli nahi, neeli dhundh wala corridor tha. Yahan ki thand seedhi haddiyon tak ja rahi thi.
+Paanchon ne line paar ki. Gaon ki awaaz ekdum band ho gayi. Bina phoolon ke tez chameli ki khushboo aayi.
 
-Bina kisi phool ke tez chameli ki khushboo aayi. Roman ne turant sabko rukne ka ishara kiya.
+**ROMAN:** “Ab yeh khushboo warning hai. Yahan yeh voice-trap ka sign hai. Koi humein andar bulaane ki setting kar raha hai.”
 
-**ROMAN:** “Ab yeh smell warning hai. Hum Pretlok ki side par hain. Koi humse pehle yahan baitha hai.”
-
-Seedhiyon ke neeche andhere mein kuch hila. Wapas mudne se pehle hi ek awaaz aayi.
+Andhere se ek pehchaani hui awaaz aayi.
 
 ## Page 20 — Teen Baar Naam!
 
@@ -212,7 +222,7 @@ Rashmika chaunk kar ruk gayi. Uske haath se phone chhootte-chhootte bacha.
 
 **AWAAZ:** “Rashmika… beta, main gir gayi hoon…”
 
-**ROMAN:** *(chillate hue)* “Rashmika, reply mat kar! Yahan voice-copy wala trap hota hai. Teesri call pe bhi—”
+**ROMAN:** *(chillate hue)* “Rashmika, ruk! Awaaz teri mummy ki hai, par bolne wala woh nahi! Reply mat kar!”
 
 **AWAAZ:** “RASHMIKA!!”
 
@@ -220,7 +230,7 @@ Teesri awaaz bilkul uski Mummy ki thi. Rashmika ki aankhon mein aansu aa gaye.
 
 ## Page 21 — Andar Koodna
 
-**NANCY:** “Rashmika, ruk! Teri mummy Mumbai mein hain. Abhi ghar par call ki thi!”
+**NANCY:** “Rashmika, ruk! Teri mummy Mumbai mein hain. Abhi toh tune unse call pe baat ki thi!”
 
 Par Rashmika ne kuch nahi suna. Wo seedhi darwaze ke andar daud gayi.
 
@@ -260,7 +270,7 @@ Saamne rang-birange jharokhe, lal-peeli lanterns, aur hans-khel rahe bachche the
 
 Sabziwala muskura kar neele rang ke kaddu tol raha tha. Harry khush hoke uske paas gaya.
 
-**HARRY:** “Bhaiya, Ahmedabad highway kitni door hai?”
+**HARRY:** “Bhaiya, Panaji ka raasta kitni door hai?”
 
 Sabziwala hans ke bola, “Peeche wali aasmaani gali se seedha!”
 
@@ -280,7 +290,9 @@ Dada-ji ke haath mein rakhe sir ne palkein jhapkayi aur pyaar se muskuraya.
 
 **DADA-JI:** “Shukriya beta! 1857 ki ladayi mein gir gaya tha. Ab haath mein hi rakhta hoon — aasaan rehta hai.”
 
-Roman ne Harry ko side kheench liya. “Uncle ka head detachable hai, bhai. Review baad mein dena, abhi thoda quietly chalte hain.”
+Roman ne Harry ko side kheench liya.
+
+**ROMAN:** “Uncle ka sir unke haath mein hai. Ghoor mat. Aur please uncle ek selfie mat bolna. Frame kaise set karega?”
 
 ## Page 26 — Ek Pyaari Galti
 
@@ -330,11 +342,11 @@ Tabhi ek pillar ke peeche se ek patla, jhukta hua haath nikla aur Roman ki colla
 
 ## Page 30 — Vetaal Kaka
 
-Paanchon dost tezi se zameen ke neeche jaati gehri seedhiyon se utar gaye — ye Gujarat ki purani stepwell (vav) jaisi thi. Upar ka patthar dhadaam se band ho gaya.
+Paanchon ek gehri patthar ki seedhi se neeche utar gaye. Upar ka darwaza band ho gaya.
 
 Saamne safed uljhe baal, chamakdaar peeli aankhein aur puraani neeli shawl mein ek buzurg muskura raha tha. Uske haath mein peetal ki laathi thi.
 
-**ROMAN:** “Betaal! Paheli wale. Kaka, pehle bachaa lo, quiz baad mein le lena.”
+**ROMAN:** “Vetaal Kaka? Achha, main aapki category jaanta hoon. Paheliyaan. Abhi multiple choice bhi chalega, bas darwaza band kar do!”
 
 **VETAAL KAKA:** “Vetaal Kaka bol, beta! Retired paheli-maker aur full-time chai lover. Tum log abhi seedha maut ke bazaar mein ghus aaye the.”
 
@@ -348,7 +360,7 @@ Vetaal Kaka ne hawa mein dhue se ek tasveer banayi — ek bhoot maa apne chhote 
 
 **VETAAL KAKA:** “Yahan afwaah hai ki zinda insaan ki shadow se chipak kar bhoot bahar ja sakta hai. Isliye shikari tumhare peeche hain. Par bahar Pretlok ka jaadu nahi chalta. Gate par hi unhe rokna hoga.”
 
-**ROMAN:** “Matlab hum yahan tourist bhi hain aur free ride bhi. Great. Kisi ko lift nahi deni.”
+**ROMAN:** “Matlab body chahiye inko? Meri mein back pain aur overthinking already installed hai. Return policy maangenge.”
 
 ## Page 32 — Saat Duniya (Seven Realms)
 
@@ -366,15 +378,17 @@ Vetaal Kaka ne kaale paani pe ek chamakta map khola. Usme saat alag ilake dikh r
 
 Vetaal Kaka ne darwaze ke neele nishaan par lohe ki keel lagayi. Bahar ke nakhun wahin ruk gaye.
 
-**ROMAN:** “Yeh seal hai. Yahan loha isko lock karta hai. Ghar ki keel se aisa kuch nahi hoga — woh bas photo taangegi.”
+**ROMAN:** “Yeh neeli mitti heat chhupaayegi. Face aur haathon pe lagaao. Naak ke andar nahi, Harry. Bhoot banna hai, civil work nahi.”
 
 Kaka ne ek matka khola. Andar Pretlok ki neeli mitti aur raakh thi.
 
 **VETAAL KAKA:** “Chehre aur haathon pe lagao. Yahan ki mitti tumhari body heat chhupa degi.”
 
-**NANCY:** “Kitni der?”
+**NANCY:** “Mitti kitni der tak kaam karegi? Aur agar baarish aa gayi toh?”
 
-**ROMAN:** “Jab tak sookhe ya dhule nahi. Baarish dikhe toh hero wali slow-motion entry mat lena.”
+**ROMAN:** “Yeh neeli mitti heat chhupaayegi. Face aur haathon pe lagaao. Naak ke andar nahi, Harry. Bhoot banna hai, civil work nahi.”
+
+**ROMAN:** “Neela namak Pretlok ka hai. Isse seal banegi. Ghar ka kitchen salt alag hai. Woh phenka toh shikari bolega, Seasoning achhi hai.”
 
 ## Page 34 — Harry Aur Rashmika Ki Mitti
 
@@ -386,7 +400,7 @@ Harry ki saans tham gayi — uska dil achanak itni zor se bajne laga jaise shaad
 
 *— DHUM! DHUM! DHUM! —*
 
-**ROMAN:** “Harry, saans normal. Teri crush ko pata chal gaya, ab poore bazaar ko announcement mat bhej.”
+**ROMAN:** “Rashmika ne tere gaal pe mitti lagaayi hai. Itna blush mat kar. Disguise lagte hi tera face notification light ban gaya.”
 
 ## Page 35 — Ghost-Walk Training
 
@@ -404,7 +418,7 @@ Harry ne bhi udne ki koshish ki… par apni hi lace mein phans ke zameen pe seed
 
 Roman chupke se Harry ke paas gaya aur uske kaan mein dheere se phusphusaya.
 
-**ROMAN:** “Tere joote ulte honge toh local lagega… arre, joke tha! Harry, pehen mat—”
+**ROMAN:** “Ulte joote pehen lega toh local lagega… arre joke tha! Bhai, har bakwaas ka practical nahi karna hota!”
 
 Harry ne bina soche-samjhe apne laal sneakers utaare aur left wala right mein, right wala left mein pehen liye.
 
@@ -454,7 +468,7 @@ Peeche achanak Nancy ne Harry ke pair dekhe aur sir pakad liya.
 
 **NANCY:** “Roman, ghar pahunch ke tera PlayStation main chhupaungi.”
 
-**ROMAN:** “Harry, meri galti. Bahar pahunchte hi seedhe karwaata hoon. Tab tak dheere.”
+**ROMAN:** “Haan, meri galti. Joke maara tha, tu implementation pe chala gaya. Bahar nikalte hi joote seedhe karte hain.”
 
 ## Page 41 — Tez Chameli Ki Khushboo
 
@@ -468,7 +482,7 @@ Sabke pair aage nahi… peeche ki taraf the.
 
 Roman ne sabko ek khambe ke peeche bula kar dheere se teen rule bataye.
 
-**ROMAN:** “Quick briefing: free paan mat lena, yahan khaaya toh yahin atakoge. Copy wali awaaz ko reply mat karna. Aur Harry… free likha ho toh pehle mujhse poochhna.”
+**ROMAN:** “Free paan mat khaana. Yahan free trial ke baad subscription cancel nahi hota. Copy wali awaaz ko reply nahi. Harry, free sun ke tera dimaag airplane mode mein kyun chala jaata hai?”
 
 Saamne Chudail Gaon ka bada darwaza khul gaya. Neeli battiyaan jhalmala rahi thi.
 
@@ -480,7 +494,7 @@ Chudail Gaon dekhne mein kisi purane Rajasthani mele jaisa lag raha tha — bas 
 
 Chudailon ka sabse bada niyam hota hai mehmaan ki izzat. Agar koi unke gaon mein shanti se aaye, toh wo pehle izzat deti hain — par agar kisi ne rule toda, toh seedha lock-up!
 
-**ROMAN:** *(dheere se)* “Normal walk. Kisi ko ghoorna nahi. Harry, tu bas shopping review mat shuru kar dena.”
+**ROMAN:** *(dheere se)* “Normal walk. Kisi ko ghoorna nahi. Aur please kisi chudail se skincare routine mat poochh lena.”
 
 ## Page 44 — Harry Ka Ulta Swag
 
@@ -510,7 +524,7 @@ Auntie ne ghoom kar Harry ke paas aakar lambi saans li. Sabki jaan gale mein aa 
 
 Roman turant beech mein aake nakli rone laga!
 
-**ROMAN:** “Auntie, iska aam se emotional connection hai. Aakhri kaam mango shake order karna tha. Delivery aayi, customer chala gaya.”
+**ROMAN:** “Auntie, iska last order mango shake tha. Delivery wale ne customer unavailable daal diya… thoda permanently unavailable ho gaya bechara.”
 
 Auntie bechari emotional ho gayi aur bol kar aage badh gayi — “Hayye, bechara jawaan bacha!”
 
@@ -532,7 +546,7 @@ Dono Chudailen turant peeche hat gayi aur aadar se sir jhuka diya.
 
 Aage badh kar Roman ne Nancy ko hairaani se dekha.
 
-**ROMAN:** “Nice! Maine paan ka trap yaad kiya, tune board ki chhoti line padh li. Team mein tu isi liye hai.”
+**ROMAN:** “Nancy, kya baat hai. Maine trap padha, tune terms and conditions padh li. Tu woh ek insaan hai jiske liye companies woh likhti hain.”
 
 **NANCY:** “Unke gaon ka rule unhi par use kiya. Bas.”
 
@@ -546,7 +560,7 @@ Agla mod ek bade kaale chauraha pe khula. Wahan jale hue diyon ke beech ek moti 
 
 Billi ne Kabir ke paas se guzarte hue ajeeb si ghuraati awaaz nikali — uski peeth ke baal poore khade ho gaye.
 
-**ROMAN:** “Ab usko jaane de. Kaali billi bad luck nahi hai. Par yeh Kabir ko hi kyun ghoor rahi hai?”
+**ROMAN:** “Billi ko jaane de. Kaali billi bad luck nahi hoti. Par yeh Kabir ko aise kyun dekh rahi hai jaise usne iska paisa dena ho?”
 
 ## Page 50 — Peeche Se Awaaz
 
@@ -576,7 +590,7 @@ Gali ek chamakti kaali nadi ke kinare khatam hui. Saamne bilkul ek jaise do lakd
 
 Roman ne bataya ki ek pul Pishach Border jaata hai, aur doosra seedha Bridal Well mein ghasit ke le jaata hai.
 
-**ROMAN:** “Yahan fake pul ki reflection match nahi karti. Nancy, paani check kar. Main peeche nazar rakhta hoon.”
+**ROMAN:** “Fake pul ki reflection match nahi karegi. Nancy, paani check kar. Inhone graphics achhe banaaye hain, testing mein paisa bachaaya hai.”
 
 Nancy paani ke paas jhuki. “Haan, dono lantern ek jaisi nahi hil rahi.”
 
@@ -584,7 +598,7 @@ Nancy paani ke paas jhuki. “Haan, dono lantern ek jaisi nahi hil rahi.”
 
 Right wale pul par laal batti hawa se left taraf jhool rahi thi — par paani mein uski reflection right taraf jaa rahi thi!
 
-**NANCY:** “Right pul jaadu wala dhokha hai! Left wala asli hai — BHAAGO!”
+**NANCY:** “Left wala asli hai! Jaldi, sab mere peeche aao!”
 
 Paanchon left pul par daude — aur usi second right pul hazaron kaali titliyon mein toot kar udd gaya!
 
@@ -618,7 +632,7 @@ Meera-bai ne ghabra kar peeche chhaton ki taraf dekha.
 
 **MEERA-BAI:** “Suno! Gaon ke buzurg isliye pareshan hain kyunki aaj raat sirf 5 insaan nahi — ek purana ‘Pret-Swaroop’ (shape-shifting body-thief) bhi tumhare raaste mein ghus chuka hai!”
 
-**ROMAN:** “Chehra copy karne wala? Haan, diary mein tha. Par usko pehchaanein kaise — shadow se ya kisi aur sign se?”
+**ROMAN:** “Chehra copy karne wala? Pret-Swaroop. Diary mein padha tha. Face se toh pakad nahi sakte. Shadow aur body heat mein kya difference dikhega?”
 
 **MEERA-BAI:** “Face pe bharosa mat karna. Uski shadow aur body heat check karna. Woh uska chehra pehnega jis par tum sabse zyada trust karte ho.”
 
@@ -654,7 +668,7 @@ Boundary ke paar aate hi Harry zameen pe baith gaya aur apne laal joote seedhe p
 
 Nancy ne Vetaal ka peetal ka compass nikala. Sui seedhi ek kaale maidan ki taraf ishara kar rahi thi jahan hari aag jal rahi thi.
 
-**ROMAN:** “Pishach ka area. Ab silent mode — asli wala, vibration bhi nahi.”
+**ROMAN:** “Pishach ka area. Sab silent mode. Harry, whisper ka matlab normal awaaz mein psst chillana nahi hai.”
 
 ## Page 60 — Ch 3 End — Pishach Border
 
@@ -672,7 +686,7 @@ Pishach Shamshan mein na hawa thi, na chaand — bas thandi raakh aur hari chita
 
 Roman ne zameen par chamakte neele sendha namak ki ek patli line kheench di.
 
-**ROMAN:** *(dheere se)* “Dheere chalna. Yeh line thoda time degi, invisibility nahi. Harry, please abhi chheenk ka plan mat banana.”
+**ROMAN:** *(dheere se)* “Dheere chal. Namak thoda time dega, invisibility nahi. Aur chheenk aaye toh pehle bata dena… nahi, rehne de. Announce karega toh bhi marenge.”
 
 Jaise hi usne ‘chheenk’ bola, Harry ki naak mein duniya bhar ki khujli shuru ho gayi!
 
@@ -762,7 +776,7 @@ Jaise hi Pishach us safed line pe aaya — ek neeli bijli chamki aur use 10 foot
 
 **NANCY:** “Roman, ye namak sach mein kaam karta hai?!”
 
-**ROMAN:** “Yahan ka neela namak hai, behan. Pretlok ka security guard samajh. Ghar ka table salt mat utha laana next time.”
+**ROMAN:** “Neela namak Pretlok ka hai. Isse seal banegi. Ghar ka kitchen salt alag hai. Woh phenka toh shikari bolega, Seasoning achhi hai.”
 
 ## Page 71 — Pishach Elder Ka Sawaal
 
@@ -796,9 +810,9 @@ Ek pal ke liye sab bhool gaye ki wo maut ke beech khade hain.
 
 Seedhiyan upar jaate hi raakh gayab ho gayi. Saamne bade-bade imli aur bargad ke ped the — jugnuon se chamakte hue.
 
-**ROMAN:** “Yakshini Jungle. Yahan tumhari favourite cheez hi trap banti hai. Harry, Rashmika saamne se aaye toh pehle check kar lena ki asli wali bagal mein toh nahi hai.”
+**ROMAN:** “Yakshini Jungle. Jo sabse zyada chahiye, wahi dikhega. Harry, do Rashmika dikhein toh khush mat ho jaana. Teri ek ke saamne awaaz nahi nikalti.”
 
-**ROMAN:** “Dhokha jitna perfect lage, utna doubt karo. Real life mein chai ke saath kam se kam ek biscuit toh toota milta hai.”
+**ROMAN:** “Yakshini Jungle. Jo sabse zyada chahiye, wahi dikhega. Harry, do Rashmika dikhein toh khush mat ho jaana. Teri ek ke saamne awaaz nahi nikalti.”
 
 ## Page 75 — Bina Echo Wali Ghungroo
 
@@ -820,7 +834,7 @@ Harry khushi se dono haath aage badhaata hai. Par jaise hi wo aage badhe — ach
 
 Ek hi pal mein paanchon dost alag-alag dhundh ke kamron mein phans gaye.
 
-Roman ko peeche se Dadi ki garam chai wali awaaz sunai di — “Beta, aaja! Garam dhokla bana hai!”
+Roman ko peeche se Grandma ki garam chai wali awaaz sunai di — “Beta, aaja! Garam poi bana hai!”
 
 Doosri taraf Harry ko spotlight aur hazaron logon ki taaliyan sunai di!
 
@@ -834,21 +848,21 @@ Sabse khatarnaak phanda wohi hai jo ghar jaisa lage.
 
 ## Page 79 — Ghar Jaisa Dhokha
 
-Roman ke saamne achanak Navapur ka poora aangan ban kar aa gaya! Garam chai, chalti pankhi, aur Dadi ki muskaan.
+Roman ke saamne achanak Saligao ka poora aangan ban kar aa gaya! Garam chai, chalti pankhi, aur Grandma ki muskaan.
 
-**FAKE DADI:** “Aaja beta, kuch nahi hua tha. Sab sapna tha. Chai pee le.”
+**FAKE GRANDMA:** “Aaja beta, kuch nahi hua tha. Sab sapna tha. Chai pee le.”
 
 Roman muskuraya aur cup pakadne hi wala tha — par ek inch door ruk gaya.
 
 ## Page 80 — Mendhak Test!
 
-**ROMAN:** “Dadi, school mein meri sabse famous complaint kaunsi thi? Woh tiffin wala scene?”
+**ROMAN:** “Grandma, ek baat batao. Third class mein aapke biscuit tin mein maine kya chhupaaya tha?”
 
-Fake Dadi hans ke boli: “Tu bahut sharif bacha tha beta, kabhi shararat nahi ki!”
+Fake Grandma hans ke boli: “Tu bahut sharif bacha tha beta, kabhi shararat nahi ki!”
 
-Roman ne cup neeche rakh diya. “Main aur sharif? Casting achhi hai, research weak. Asli Dadi aaj bhi steel ke dabbe wala mendhak nahi bhooli.”
+Roman ne cup neeche rakh diya. “Main aur sharif? Casting achhi hai, research weak. Asli Grandma aaj bhi steel ke dabbe wala mendhak nahi bhooli.”
 
-Ek pal mein Fake Dadi hazaron gulaabi pankhudiyon mein bikhar gayi!
+Ek pal mein Fake Grandma hazaron gulaabi pankhudiyon mein bikhar gayi!
 
 ## Page 81 — Superstar Harry Ki Entry
 
@@ -1022,7 +1036,7 @@ Mehal ke bade darwaze khule. Andar unche peetal ke badi kursi par Jinn Qazi bait
 
 **CAPTAIN:** “Huzoor! Ye insaan 4 ilake paar karke zinda dhadkan aur chori kiya namak leke ghoom rahe hain!”
 
-**ROMAN:** “Sir, gift hai. Vetaal Kaka se mila. Bill nahi diya unhone; ab main customer care kahan dhoondhun?”
+**ROMAN:** “Sir, namak gift mila. Chori ka nahi hai. Vetaal Kaka ne diya tha. Unka number hota toh speaker pe laga deta.”
 
 ## Page 101 — Nancy Ki Wakaalat
 
@@ -1138,7 +1152,7 @@ Deewar par do lines likhi thi: “Sab yaad hona, sab samajhna nahi hota. Aur lib
 
 Library mein chalte hue Nancy ne ek ajeeb cheez notice ki — har pillar pe lage bade sheeshe kaale kapde se dhake hue the.
 
-**ROMAN:** *(dheere se)* “In mirrors pe Pretlok ki seal hai. Kapda hataaya toh doosri side wala tumhe dekh lega. Harry, baal rehne de. Tera reflection already zyada confident hai.”
+**ROMAN:** *(dheere se)* “Covered mirror mat khol. Doosri side wala bahar aa sakta hai. Harry, baal rehne de. Tu date pe nahi hai.”
 
 Harry ne chupke se ek chhote aaine ka kona utha kar apne baal set karne ka socha…
 
@@ -1186,11 +1200,11 @@ Sone ki syahi ne sabke pairon ko dheere se zameen pe rok diya.
 
 ## Page 121 — Sawaal #1 — Roman
 
-**BRAHMARAKSHAS:** “Roman, batao — human world ka Peepal aur Pretlok ka gate-tree alag kaise hain?”
+**BRAHMARAKSHAS:** “Roman, batao — human world ka bargad aur Pretlok ka gate-tree alag kaise hain?”
 
 Roman ne floor par bane jadon ke nishaan ki taraf dekha.
 
-**ROMAN:** “Bahar Peepal ek ped hai. Yahan kuch pedon ki jadon par seven-line seal hoti hai — wahi raasta kholti hai. Har ped gate nahi. Warna nursery wale travel agent hote.”
+**ROMAN:** “Human world mein bargad ek tree hai. Pretlok mein seven-line seal wali jaden gate kholti hain. Warna Goa ke gardeners immigration sambhaal rahe hote.”
 
 **BRAHMARAKSHAS:** “Sahi. Rule ke saath uski boundary bhi yaad hai tumhe.”
 
@@ -1296,7 +1310,7 @@ Pul se pehle ek pathar ke peeche se bilkul Vetaal Kaka jaisi awaaz aayi — “A
 
 Harry jaane hi wala tha ki Roman ne rok diya.
 
-**ROMAN:** “Ruk. Kaka ne seventh gate pe milne ko bola tha. Yeh humein ulta le ja raha hai. Awaaz same hai, plan nahi.”
+**ROMAN:** “Ruk. Kaka ne main gate pe milne ko bola tha. Yeh awaaz humein side lane mein bula rahi hai. Same voice. Different instruction. Trap.”
 
 Nancy ne pathar phenka — ek chhota shaitaan khavis cheekh ke bhaag gaya!
 
@@ -1380,7 +1394,7 @@ Roman khushi se Harry ki peeth pe thappad maar ke bola — “Aaj se tu Captain 
 
 Jaate-jaate ek 8-foot wale Khavis ne muskura kar Roman ko arm-wrestling ke liye bulaya!
 
-**ROMAN:** “Bhai, tumhara ek bicep mera poora budget hai. Main handshake se khush hoon.”
+**ROMAN:** “Bhai, tumhara bicep meri poori thigh se bada hai. Arm-wrestling rehne do. Mujhe isi haath se khaana khaana hai.”
 
 Sab hastey hue upar barf wali seedhiyon ki taraf daude!
 
@@ -1410,7 +1424,7 @@ Na uske daant baj rahe the. Na uske moonh se ek bhi safed bhaap nikal rahi thi. 
 
 Nancy ne Roman ko chup-chaap sab clues ginwaye — Silver Seal skip, 500 saal purani line, aur ab zero saans.
 
-**ROMAN:** *(dheere se)* “Abhi usse confront mat kar. Jagah narrow hai, aur woh humse strong ho sakta hai. Kaka tak saath chalte hain. Kisi ko akela nahi chhodna.”
+**ROMAN:** *(dheere se)* “Yahan confront kiya toh woh humein neeche phenk sakta hai. Pehle Kaka tak. Aur Harry ko mat bata abhi, woh whisper mein bhi announcement karta hai.”
 
 ## Page 149 — Hawa Wali Lift
 
@@ -1434,7 +1448,7 @@ Bargad ki moti jad se achanak Vetaal Kaka ulta latak ke neeche koode — aankhon
 
 **VETAAL KAKA:** “Shabaash! Tumne chheh duniya paar kar li! Main apne bhai se paanch sone ke sikke jeet gaya!”
 
-**ROMAN:** “Kaka, gatekeeper bhi aap? Itna bada job title chai ke time bata dete toh hum thoda kam panic karte.”
+**ROMAN:** “Kaka, aap gatekeeper ho? Pehle bata dete. Hum poori raat aapko helpful side character samajhte rahe.”
 
 **VETAAL KAKA:** “Thoda suspense rehna chahiye na beta!”
 
@@ -1466,7 +1480,7 @@ Harry darr ke bola — “Ruko, hum mein raaz kiske paas hai?!”
 
 **NANCY:** “Jinhe sach nahi pata tha, unhe blame nahi kar sakte. Par ab pata hai toh gate bina check kiye kholna hamari galti hogi.”
 
-**ROMAN:** “Pehle check, phir exit. Ghar pahunchne ki jaldi mein problem ghar nahi le jaayenge.”
+**ROMAN:** “Pehle check, phir exit. Horror movie mein sab bolte hain, yeh log itne bewakoof kyun hain? Aaj apna chance hai.”
 
 Gate Betaal khush hoke sone ki chingariyon mein udd gaya — aur bada Sunrise Gate khul gaya!
 
@@ -1478,7 +1492,7 @@ Subah ki chamakdaar sunehri dhoop andar aa rahi thi. Harry chillaya: “GHAR! MU
 
 Wo koodne hi wala tha ki Roman ne uska bag kheench ke rok liya.
 
-**ROMAN:** “Harry, brake! Gate pe condition likhi hai. Free exit ka bhi fine print nikla.”
+**ROMAN:** “Harry, brake! Upar padh! Wah, exit pe bhi hidden charges. Bas convenience fee ki kami thi.”
 
 ## Page 157 — Khatarnaak Shart
 
@@ -1492,7 +1506,7 @@ Unsealed ka matlab kisi ko clear nahi tha. Neeche ki line kaale dhue se dhaki th
 
 ## Page 158 — Paanch Bhoot Earth Pe?
 
-**ROMAN:** “Bina shadow seal kiye nikle toh koi humse chipak sakta hai. Magic us side nahi chalega, par kisi ko hamare saath jaane ka chance nahi dena.”
+**ROMAN:** “Shadow seal nahi ki toh koi humse chipak ke nikal sakta hai. Bina protection ke exit bhi nahi kar sakte yahan.”
 
 **RASHMIKA:** “Nahi… hum aisa nahi kar sakte!”
 
@@ -1512,7 +1526,7 @@ Tabhi ‘Kabir’ ekdum aage aaya — uski aawaz mein ajeeb si jaldi thi.
 
 **KABIR:** “Is line ko chhodo! Ye sab sirf andhvishwas hai! Haath pakdo aur paanchon kood jao!!”
 
-**ROMAN:** “Bahar yeh rules nahi chalte. Par hum abhi Pretlok mein hain, aur yahan poori raat inka result dekha hai. Pehle line samjhenge.”
+**ROMAN:** “Kabir, rukne ko bola hai! Bahar yeh rules nahi chalte. Hum abhi andar hain. Aur tu gate se nikalne ke liye humse zyada desperate kyun hai?”
 
 ## Page 161 — Gate Sikudne Laga
 
@@ -1560,7 +1574,7 @@ Vetaal Kaka ki aankhein darr se badi ho gayi.
 
 *— HEH... HEH... HEH... —*
 
-Wo hasne laga. Uski aawaz ab ek ladke ki nahi thi — wo kisi sookhe Peepal ki lakdi ki tarah toot rahi thi!
+Wo hasne laga. Uski aawaz ab ek ladke ki nahi thi — wo kisi sookhe bargad ki lakdi ki tarah toot rahi thi!
 
 ## Page 167 — “Sabse Best Disguise!”
 
@@ -1604,7 +1618,7 @@ Wahin Pret-Swaroop ne Kabir ko jadon ke peeche ek band kamre mein chhupa diya. P
 
 Nancy ko sab yaad aaya: late shadow, Meera ki chaar body heat wali baat, silver line se bachna, purani line, barf mein bina saans chalna… aur ab gaayab shadow. Saare signs ek hi cheez keh rahe the.
 
-**ROMAN:** “Tujhe humari body nahi, gate khulwaana tha. Isliye guide ban kar saath chalta raha?”
+**ROMAN:** “Achha… tujhe body churaani hi nahi thi. Humein use karke gates khulwaane the. Hum jaan bacha rahe the, tu group project humse karwa raha tha?”
 
 ## Page 173 — Chabiyaan
 
@@ -1652,7 +1666,7 @@ Nancy ne library ka panna poora khola. Neeche likha tha: “Asli living shadows 
 
 Roman ne bacha hua neela namak daal kar chaaron shadows ke aas-paas ghera poora kiya. Gate par chaar safed nishaan jal uthe. Unki shadows se chipke kaale dhaage toot gaye.
 
-**ROMAN:** “Chaar verified. Ab koi extra passenger nahi. Kaka, Kabir entry wale kamre mein hai!”
+**ROMAN:** “Chaar shadows. Chaar seals. Koi extra passenger nahi. Kaka, asli Kabir entry wale kamre mein hai!”
 
 ## Page 179 — Asli Kabir Ki Aawaz!
 
@@ -1684,9 +1698,9 @@ Roman, Nancy, Rashmika aur Harry ne ek-doosre ka haath kas ke pakda — aur cham
 
 *— FWOOOOOOM! —*
 
-## Page 182 — Navapur Ki Dhoop
+## Page 182 — Saligao Ki Dhoop
 
-6:04 AM. Chidiya chehak rahi thi. Chaaron dost Desai Haveli ke aangan mein sukhi mitti pe dhadam se gire.
+6:04 AM. Chidiya chehak rahi thi. Chaaron dost purana Casa Vale ghar ke aangan mein sukhi mitti pe dhadam se gire.
 
 Harry ne aankh khol kar aasmaan dekha — “Real dhoop! Real mitti! No ulte pair! I love normal zindagi!”
 
@@ -1700,9 +1714,9 @@ Screen pe waqt jama hua tha: 12:20 AM.
 
 ## Page 184 — Vaada
 
-Roman ne apna haath bade Peepal ke tane par rakha.
+Roman ne apna haath bade bargad ke tane par rakha.
 
-**ROMAN:** “Kabir, hum wapas aayenge. Is baar bina plan ke ek kadam bhi nahi. Tu bas rukna, bhai.”
+**ROMAN:** “Kabir, hum wapas aayenge. Is baar poore plan ke saath. Tu bas himmat mat haarna, bhai.”
 
 **NANCY:** “Pehle entry ka map. Phir rescue plan. Guess karke dobara nahi ghusenge.”
 
@@ -1712,27 +1726,27 @@ Chaaron dost thake-maande gaon ki gali se guzar rahe the. Doodhwale ki cycle ki 
 
 Sab itna normal lag raha tha… jaise poori raat koi bura sapna tha.
 
-## Page 186 — Dadi Intezaar Kar Rahi Thi
+## Page 186 — Grandma Intezaar Kar Rahi Thi
 
-Ghar ke darwaze par Dadi haath mein peetal ki tray aur chaar chai ke cup lekar shaant khadi thi.
+Ghar ke darwaze par Grandma haath mein peetal ki tray aur chaar chai ke cup lekar shaant khadi thi.
 
 Unhe gusse mein hone ki zaroorat nahi thi — unki aankhein sab samajh gayi thi.
 
-**DADI:** “Chaar cup paanch bachchon ke liye kam padte hain. Baitho… aur batao paanchwa bachcha kahan hai?”
+**GRANDMA:** “Chaar cup paanch bachchon ke liye kam padte hain. Baitho… aur batao paanchwa bachcha kahan hai?”
 
 ## Page 187 — Asli Kahani
 
-Sabne Dadi ko poori baat bata di — Peepal gate, Pretlok Bazaar, Vetaal Kaka, saat realms, aur ulte pair wale Impostor Kabir ki.
+Sabne Grandma ko poori baat bata di — bargad gate, Pretlok Bazaar, Vetaal Kaka, saat realms, aur ulte pair wale Impostor Kabir ki.
 
-Dadi ne chup-chaap apna cup neeche rakha.
+Grandma ne chup-chaap apna cup neeche rakha.
 
-**DADI:** “Woh kaali daraar Pretlok ke andar ka raasta hai. Usse woh Navapur nahi aa gaya. Kabir ko nikaalne ke liye humein asli entry dobara dhoondhni hogi.”
+**GRANDMA:** “Woh kaali daraar Pretlok ke andar ka raasta hai. Usse woh Saligao nahi aa gaya. Kabir ko nikaalne ke liye humein asli entry dobara dhoondhni hogi.”
 
 ## Page 188 — Doosra Darwaza Kya Hai?
 
-**ROMAN:** “Diary mein second entry ka zikr tha. Uska map kahan hai? Is baar poora version chahiye, Dadi.”
+**ROMAN:** “Grandma, notebook ke missing pages chahiye. Is baar sab. Hamara dost andar hai.”
 
-**DADI:** “Peeche ke panne nikaal kar rakhe the. Main nahi chahti thi tum try karo. Kisi ko bulaane ya koi totka karne se gate nahi khulta. Uski apni jagah aur waqt hai.”
+**GRANDMA:** “Peeche ke panne nikaal kar rakhe the. Main nahi chahti thi tum try karo. Kisi ko bulaane ya koi totka karne se gate nahi khulta. Uski apni jagah aur waqt hai.”
 
 ## Page 189 — Mummy Ki Call
 
@@ -1758,13 +1772,13 @@ Awaaz achanak cut ho gayi. Nancy ne video pause ki. Patthar par aadha number aur
 
 **NANCY:** “Woh tab zinda tha. Aur gate par humne uski awaaz bhi suni. Kaka usse dhoondh rahe hain. Yeh number entry map se match karte hain.”
 
-**ROMAN:** “Torch, charger, paani, rope. Aur Pretlok ke liye diary. Is baar Harry packing check karega.”
+**ROMAN:** “Torch, rope, water, charged phones. Map ki do copies. Harry, tu packing sambhaal. Haan Jhatu, tere bina kaun galat button dabaayega?”
 
 **HARRY:** “Theek hai. Shoes seedhe rakhne ka department bhi mera.”
 
 ## Page 193 — Do Duniya, Do Subah
 
-Navapur mein subah ho chuki thi. Gali mein doodhwala cycle lekar nikla. Ek ladka green jacket pehne uske paas se guzra — normal chaal, normal shadow.
+Saligao mein subah ho chuki thi. Gali mein doodhwala cycle lekar nikla. Ek ladka green jacket pehne uske paas se guzra — normal chaal, normal shadow.
 
 Roman ek second ke liye ruk gaya. Phir usne saans chhodi. Har green jacket Kabir nahi thi.
 
@@ -1778,17 +1792,17 @@ Pretlok ke kamre mein Kabir ne sir uthaya. Bahar khade ladke ka chehra bilkul Ro
 
 Kabir ki nazar zameen par gayi. Us chehre ki shadow phir ek second late hilli.
 
-**KABIR:** “Pehle bata… third class mein Dadi ke dabbe mein kya daala tha?”
+**KABIR:** “Pehle bata… third class mein Grandma ke dabbe mein kya daala tha?”
 
 *— END OF BOOK ONE —*
 
 ## Page 195 — Ek Hafte Baad
 
-Ek hafta guzar gaya, par koi bhi dost college wapas nahi gaya. Dadi ke aangan mein saare maps aur peetal ka compass phaile hue the.
+Ek hafta guzar gaya, par koi bhi dost college wapas nahi gaya. Grandma ke aangan mein saare maps aur peetal ka compass phaile hue the.
 
-Dadi ne chupke se ek purani lohe ki chabi table pe rakh di.
+Grandma ne chupke se ek purani lohe ki chabi table pe rakh di.
 
-**DADI:** “Agar tum sab dobara Pretlok jaane ki zid kar rahe ho… toh is baar main bhi saath chalungi!”
+**GRANDMA:** “Agar tum sab dobara Pretlok jaane ki zid kar rahe ho… toh is baar main bhi saath chalungi!”
 
 ## Page 196 — Saare 6 Clues Check Karo!
 
